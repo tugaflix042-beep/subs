@@ -1,6 +1,6 @@
 1
 00:00:36,286 --> 00:00:39,080
-{\an1}<i>Numa meia-noite agreste</i>
+<i>Numa meia-noite agreste</i>
 
 2
 00:00:39,173 --> 00:00:42,134
@@ -8,27 +8,27 @@ SOLDADO DA PAZ N.º 1 DE PANEM
 
 3
 00:00:42,230 --> 00:00:45,200
-{\an1}<i>Quando eu lia, lento e triste</i>
+<i>Quando eu lia, lento e triste</i>
 
 4
 00:00:45,290 --> 00:00:49,750
-{\an1}<i>Vagos, curiosos tomos</i>
+<i>Vagos, curiosos tomos</i>
 
 5
 00:00:49,841 --> 00:00:54,130
-{\an1}<i>De ciências ancestrais</i>
+<i>De ciências ancestrais</i>
 
 6
 00:00:54,221 --> 00:00:58,970
-{\an1}<i>E já quase adormecia</i>
+<i>E já quase adormecia</i>
 
 7
 00:00:59,059 --> 00:01:03,350
-{\an1}<i>Ouvi o que parecia</i>
+<i>Ouvi o que parecia</i>
 
 8
 00:01:03,438 --> 00:01:07,360
-{\an1}<i>O som de alguém que batia</i>
+<i>O som de alguém que batia</i>
 
 9
 00:01:07,451 --> 00:01:08,851
@@ -144,31 +144,31 @@ PARTE I: O ANIVERSÁRIO
 
 36
 00:03:17,957 --> 00:03:21,001
-{\an1}<i>A lei exige que paguemos</i>
+<i>A lei exige que paguemos</i>
 
 37
 00:03:22,920 --> 00:03:25,172
-{\an1}<i>Quando levamos</i>
+<i>Quando levamos</i>
 
 38
 00:03:25,339 --> 00:03:28,509
-{\an1}<i>O que não nos pertence</i>
+<i>O que não nos pertence</i>
 
 39
 00:03:30,219 --> 00:03:32,388
-{\an1}<i>Mas com os senhores</i>
+<i>Mas com os senhores</i>
 
 40
 00:03:32,555 --> 00:03:35,391
-{\an1}<i>E as senhoras é indulgente</i>
+<i>E as senhoras é indulgente</i>
 
 41
 00:03:36,600 --> 00:03:37,935
-{\an1}<i>Se ficam com coisas</i>
+<i>Se ficam com coisas</i>
 
 42
 00:03:38,102 --> 00:03:41,856
-{\an1}<i>Que são da gente</i>
+<i>Que são da gente</i>
 
 43
 00:03:48,362 --> 00:03:50,156
@@ -7478,35 +7478,35 @@ A menos que te importes.
 
 1760
 02:12:00,547 --> 02:12:03,341
-{\an1}<i>Vais para o Céu</i>
+<i>Vais para o Céu</i>
 
 1761
 02:12:04,843 --> 02:12:07,262
-{\an1}<i>O bom velho além</i>
+<i>O bom velho além</i>
 
 1762
 02:12:08,930 --> 02:12:12,434
-{\an1}<i>E tenho um pé na porta</i>
+<i>E tenho um pé na porta</i>
 
 1763
 02:12:14,644 --> 02:12:17,188
-{\an1}<i>Mas antes de ascender</i>
+<i>Mas antes de ascender</i>
 
 1764
 02:12:17,939 --> 02:12:20,358
-{\an1}<i>Tenho coisas a fazer</i>
+<i>Tenho coisas a fazer</i>
 
 1765
 02:12:21,025 --> 02:12:25,530
-{\an1}<i>Aqui, no mundo dos vivos</i>
+<i>Aqui, no mundo dos vivos</i>
 
 1766
 02:12:27,699 --> 02:12:30,368
-{\an1}<i>Quando for pura como a pomba</i>
+<i>Quando for pura como a pomba</i>
 
 1767
 02:12:30,493 --> 02:12:34,122
-{\an1}<i>Quando aprender a amar</i>
+<i>Quando aprender a amar</i>
 
 1768
 02:12:34,873 --> 02:12:35,874
@@ -7514,19 +7514,19 @@ Maysilee?
 
 1769
 02:12:36,875 --> 02:12:38,251
-{\an1}<i>Aqui</i>
+<i>Aqui</i>
 
 1770
 02:12:38,376 --> 02:12:41,045
-{\an1}<i>No mundo dos vivos</i>
+<i>No mundo dos vivos</i>
 
 1771
 02:12:42,755 --> 02:12:45,383
-{\an1}<i>Quando já nada</i>
+<i>Quando já nada</i>
 
 1772
 02:12:46,092 --> 02:12:47,218
-{\an1}<i>Restar</i>
+<i>Restar</i>
 
 1773
 02:13:02,358 --> 02:13:04,486
@@ -7906,19 +7906,19 @@ O que fizeste? O que fizeste?
 
 1863
 02:18:17,345 --> 02:18:20,950
-{\an1}<i>No alvo busto de Atena</i>
+<i>No alvo busto de Atena</i>
 
 1864
 02:18:21,043 --> 02:18:25,120
-{\an1}<i>Que há por sobre os meus umbrais</i>
+<i>Que há por sobre os meus umbrais</i>
 
 1865
 02:18:25,214 --> 02:18:29,670
-{\an1}<i>Seu olhar tem a medonha cor</i>
+<i>Seu olhar tem a medonha cor</i>
 
 1866
 02:18:29,760 --> 02:18:33,179
-{\an1}<i>De um demónio que sonha</i>
+<i>De um demónio que sonha</i>
 
 1867
 02:18:35,733 --> 02:18:37,400
@@ -8490,35 +8490,35 @@ Nós é que agradecemos, Haymitch.
 
 1999
 02:27:45,523 --> 02:27:49,270
-{\an1}<i>No meio do prado</i>
+<i>No meio do prado</i>
 
 2000
 02:27:49,360 --> 02:27:52,655
-{\an1}<i>Debaixo do salgueiro</i>
+<i>Debaixo do salgueiro</i>
 
 2001
 02:27:53,406 --> 02:27:57,200
-{\an1}<i>Uma cama de relva</i>
+<i>Uma cama de relva</i>
 
 2002
 02:27:57,285 --> 02:28:01,200
-{\an1}<i>Uma almofada verde e macia</i>
+<i>Uma almofada verde e macia</i>
 
 2003
 02:28:01,289 --> 02:28:04,000
-{\an1}<i>Pousa a tua cabeça</i>
+<i>Pousa a tua cabeça</i>
 
 2004
 02:28:05,251 --> 02:28:09,200
-{\an1}<i>E fecha os olhos</i>
+<i>E fecha os olhos</i>
 
 2005
 02:28:09,297 --> 02:28:11,883
-{\an1}<i>Quando os abrires</i>
+<i>Quando os abrires</i>
 
 2006
 02:28:13,301 --> 02:28:16,262
-{\an1}<i>O sol irá nascer</i>
+<i>O sol irá nascer</i>
 
 2007
 02:28:35,457 --> 02:28:42,464

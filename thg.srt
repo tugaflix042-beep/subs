@@ -1,6 +1,6 @@
 1
 00:00:36,286 --> 00:00:39,080
-<i>Numa meia-noite agreste</i>
+{\an1}<i>Numa meia-noite agreste</i>
 
 2
 00:00:39,173 --> 00:00:42,134

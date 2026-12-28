@@ -1,7 +1,6 @@
 1
 00:00:06,000 --> 00:00:12,074
-Anuncie o seu produto ou marca aqui
-Contacte www.OpenSubtitles.org
+
 
 2
 00:01:16,643 --> 00:01:18,420
@@ -22,17 +21,17 @@ Que mal-educados.
 
 6
 00:01:30,702 --> 00:01:34,201
-É o que acontece quando trabalhas
+Ã‰ o que acontece quando trabalhas
 seis dias por semana na mina e...
 
 7
 00:01:34,202 --> 00:01:37,355
-Até os pássaros começam a pensar
-que são donos da floresta.
+AtÃ© os pÃ¡ssaros comeÃ§am a pensar
+que sÃ£o donos da floresta.
 
 8
 00:01:40,875 --> 00:01:42,751
-Quando partes em digressão?
+Quando partes em digressÃ£o?
 
 9
 00:01:42,752 --> 00:01:44,654
@@ -40,28 +39,28 @@ Daqui a algumas horas.
 
 10
 00:01:45,421 --> 00:01:47,157
-Então, vamos.
+EntÃ£o, vamos.
 
 11
 00:02:41,978 --> 00:02:44,589
-- Estás bem. Estás bem.
+- EstÃ¡s bem. EstÃ¡s bem.
 - Larga-me!
 
 12
 00:02:46,816 --> 00:02:49,052
-Estás bem. Estás a salvo.
+EstÃ¡s bem. EstÃ¡s a salvo.
 
 13
 00:02:49,110 --> 00:02:51,278
-Está tudo bem, estás comigo.
+EstÃ¡ tudo bem, estÃ¡s comigo.
 
 14
 00:02:51,279 --> 00:02:53,097
-Estás comigo.
+EstÃ¡s comigo.
 
 15
 00:02:58,745 --> 00:03:01,622
-Está tudo bem.
+EstÃ¡ tudo bem.
 
 16
 00:03:01,623 --> 00:03:03,733
@@ -69,19 +68,19 @@ Desculpa.
 
 17
 00:03:07,128 --> 00:03:09,948
-Devíamos...
+DevÃ­amos...
 
 18
 00:03:11,799 --> 00:03:13,785
-Devíamos ir andando.
+DevÃ­amos ir andando.
 
 19
 00:03:33,821 --> 00:03:35,489
-Vais à estação do comboio?
+Vais Ã  estaÃ§Ã£o do comboio?
 
 20
 00:03:35,490 --> 00:03:38,325
-Já vais lá ter muitas pessoas
+JÃ¡ vais lÃ¡ ter muitas pessoas
 a despedirem-se de ti.
 
 21
@@ -91,12 +90,12 @@ de quem realmente gosto.
 
 22
 00:03:42,288 --> 00:03:44,816
-Talvez seja mais fácil
-se eu não for.
+Talvez seja mais fÃ¡cil
+se eu nÃ£o for.
 
 23
 00:03:46,468 --> 00:03:49,836
-São apenas algumas semanas.
+SÃ£o apenas algumas semanas.
 Voltarei antes da neve derreter.
 
 24
@@ -118,8 +117,8 @@ Pois, fingiram bem.
 
 28
 00:03:58,680 --> 00:04:02,709
-Fiz o necessário para sobreviver.
-Se não o fizesse, estaria morta.
+Fiz o necessÃ¡rio para sobreviver.
+Se nÃ£o o fizesse, estaria morta.
 
 29
 00:04:11,776 --> 00:04:13,720
@@ -144,7 +143,7 @@ Haymitch!
 34
 00:04:57,989 --> 00:05:01,267
 Haymitch, acorda.
-É o dia da digressão.
+Ã‰ o dia da digressÃ£o.
 
 35
 00:05:01,993 --> 00:05:03,728
@@ -152,11 +151,11 @@ Haymitch.
 
 36
 00:05:18,468 --> 00:05:19,634
-O que estás a fazer?
+O que estÃ¡s a fazer?
 
 37
 00:05:19,635 --> 00:05:21,746
-A imprensa está cá
+A imprensa estÃ¡ cÃ¡
 daqui a uma hora.
 
 38
@@ -166,7 +165,7 @@ devias ter pedido ao Peeta.
 
 39
 00:05:26,309 --> 00:05:28,018
-Pedir-me o quê?
+Pedir-me o quÃª?
 
 40
 00:05:28,019 --> 00:05:31,255
@@ -175,7 +174,7 @@ sem me provocares uma pneumonia.
 
 41
 00:05:32,106 --> 00:05:35,593
-És uma pessoa
+Ã‰s uma pessoa
 estranhamente controversa.
 
 42
@@ -184,11 +183,11 @@ Mas tens as tuas virtudes.
 
 43
 00:05:40,281 --> 00:05:42,115
-Queres pão, Katniss?
+Queres pÃ£o, Katniss?
 
 44
 00:05:42,116 --> 00:05:44,326
-Não, já comi no Forno,
+NÃ£o, jÃ¡ comi no Forno,
 mas obrigada.
 
 45
@@ -197,8 +196,8 @@ De nada.
 
 46
 00:05:48,539 --> 00:05:52,042
-Vocês têm muito que praticar
-antes do espectáculo.
+VocÃªs tÃªm muito que praticar
+antes do espectÃ¡culo.
 
 47
 00:05:52,043 --> 00:05:56,614
@@ -229,7 +228,7 @@ Que coragem.
 
 53
 00:06:32,834 --> 00:06:34,777
-Que espírito.
+Que espÃ­rito.
 
 54
 00:06:34,836 --> 00:06:36,446
@@ -254,7 +253,7 @@ tornar isto muito mais simples,
 
 59
 00:06:48,182 --> 00:06:51,059
-se concordarmos em não mentir
+se concordarmos em nÃ£o mentir
 um ao outro. O que te parece?
 
 60
@@ -271,7 +270,7 @@ Tenho um problema, Mna. Everdeen.
 
 63
 00:07:07,201 --> 00:07:11,788
-Um problema que começou no momento em que
+Um problema que comeÃ§ou no momento em que
 revelaste as amoras venenosas na arena.
 
 64
@@ -286,12 +285,12 @@ naquele momento.
 
 66
 00:07:18,880 --> 00:07:20,380
-Mas aqui estás tu.
+Mas aqui estÃ¡s tu.
 
 67
 00:07:20,381 --> 00:07:22,966
 Suponho que consegues
-imaginar onde está ele.
+imaginar onde estÃ¡ ele.
 
 68
 00:07:22,967 --> 00:07:25,161
@@ -300,11 +299,11 @@ Acho que sim.
 69
 00:07:25,386 --> 00:07:27,762
 Depois daquele fiasco,
-não podia fazer outra coisa
+nÃ£o podia fazer outra coisa
 
 70
 00:07:27,763 --> 00:07:30,875
-senão deixar-te continuar
+senÃ£o deixar-te continuar
 com o teu teatro.
 
 71
@@ -322,7 +321,7 @@ Impressionante. De verdade.
 
 74
 00:07:38,274 --> 00:07:41,135
-Convenceste as pessoas no Capitólio.
+Convenceste as pessoas no CapitÃ³lio.
 
 75
 00:07:41,152 --> 00:07:45,556
@@ -331,8 +330,8 @@ dos Distritos acreditaram.
 
 76
 00:07:45,615 --> 00:07:48,575
-Não sabes isto,
-mas em vários Distritos,
+NÃ£o sabes isto,
+mas em vÃ¡rios Distritos,
 
 77
 00:07:48,576 --> 00:07:53,288
@@ -341,7 +340,7 @@ com as amoras, como um acto de desafio,
 
 78
 00:07:53,289 --> 00:07:55,248
-não como um acto de amor.
+nÃ£o como um acto de amor.
 
 79
 00:07:55,249 --> 00:07:58,041
@@ -350,7 +349,7 @@ uma rapariga do Distrito 12,
 
 80
 00:07:58,042 --> 00:08:01,338
-pode desafiar o Capitólio
+pode desafiar o CapitÃ³lio
 e ficar impune,
 
 81
@@ -364,25 +363,25 @@ de se revoltarem?
 
 83
 00:08:08,095 --> 00:08:11,097
-Isso pode levar a uma revolução.
+Isso pode levar a uma revoluÃ§Ã£o.
 
 84
 00:08:11,098 --> 00:08:14,309
-E numa fracção de segundos,
+E numa fracÃ§Ã£o de segundos,
 todo o sistema colapsa.
 
 85
 00:08:14,310 --> 00:08:18,271
-Deve ser um sistema frágil
+Deve ser um sistema frÃ¡gil
 para cair com algumas amoras.
 
 86
 00:08:18,272 --> 00:08:20,550
-Sim, de facto é.
+Sim, de facto Ã©.
 
 87
 00:08:20,691 --> 00:08:22,692
-Mas não da forma que imaginas.
+Mas nÃ£o da forma que imaginas.
 
 88
 00:08:22,693 --> 00:08:23,600
@@ -399,7 +398,7 @@ Esta tua cidade reduzida a cinzas.
 
 91
 00:08:30,451 --> 00:08:31,618
-Imagina-a destruída.
+Imagina-a destruÃ­da.
 
 92
 00:08:31,619 --> 00:08:32,827
@@ -407,7 +406,7 @@ Radioactiva,
 
 93
 00:08:32,828 --> 00:08:37,191
-enterrada na poeira como se não
+enterrada na poeira como se nÃ£o
 tivesse existido, tal como o Distrito 13.
 
 94
@@ -422,16 +421,16 @@ Mas aquilo foram Jogos.
 96
 00:08:46,384 --> 00:08:49,844
 - Gostarias de estar numa guerra?
-- Não.
+- NÃ£o.
 
 97
 00:08:49,845 --> 00:08:52,999
-Óptimo.
-Eu também não.
+Ã“ptimo.
+Eu tambÃ©m nÃ£o.
 
 98
 00:08:53,140 --> 00:08:55,334
-Foi a tua mãe que os fez?
+Foi a tua mÃ£e que os fez?
 
 99
 00:08:56,185 --> 00:08:57,795
@@ -439,7 +438,7 @@ Foi o Peeta.
 
 100
 00:08:58,396 --> 00:09:00,923
-Que rapaz adorável.
+Que rapaz adorÃ¡vel.
 
 101
 00:09:01,315 --> 00:09:03,092
@@ -447,13 +446,13 @@ Conta-me.
 
 102
 00:09:03,651 --> 00:09:09,656
-Quando é que ele se apercebeu do tamanho
-da tua indiferença em relação a ele?
+Quando Ã© que ele se apercebeu do tamanho
+da tua indiferenÃ§a em relaÃ§Ã£o a ele?
 
 103
 00:09:09,657 --> 00:09:12,534
-- Não sou indiferente.
-- Não mintas!
+- NÃ£o sou indiferente.
+- NÃ£o mintas!
 
 104
 00:09:12,535 --> 00:09:14,353
@@ -461,11 +460,11 @@ Prometeste.
 
 105
 00:09:17,248 --> 00:09:20,109
-Porque não me mata agora?
+Porque nÃ£o me mata agora?
 
 106
 00:09:23,170 --> 00:09:25,489
-Não te quero matar.
+NÃ£o te quero matar.
 
 107
 00:09:26,048 --> 00:09:28,341
@@ -473,12 +472,12 @@ Quero que sejamos amigos.
 
 108
 00:09:28,342 --> 00:09:31,845
-- Se não amigos, então, aliados.
+- Se nÃ£o amigos, entÃ£o, aliados.
 - Que preciso de fazer?
 
 109
 00:09:31,846 --> 00:09:38,294
-Quando tu e o Peeta estiverem em digressão,
+Quando tu e o Peeta estiverem em digressÃ£o,
 tens de sorrir. Tens que estar agradecida.
 
 110
@@ -493,12 +492,12 @@ preparada, para fazer tudo por amor.
 
 112
 00:09:45,443 --> 00:09:47,136
-Sim, o quê?
+Sim, o quÃª?
 
 113
 00:09:47,236 --> 00:09:49,805
-- Vou convencê-los.
-- Não.
+- Vou convencÃª-los.
+- NÃ£o.
 
 114
 00:09:50,031 --> 00:09:51,974
@@ -526,23 +525,23 @@ Absorvam tudo.
 
 120
 00:10:27,517 --> 00:10:31,158
-Isto é terreno sagrado.
+Isto Ã© terreno sagrado.
 
 121
 00:10:31,354 --> 00:10:34,912
-História foi feita aqui.
+HistÃ³ria foi feita aqui.
 
 122
 00:10:37,905 --> 00:10:40,461
-Vocês habituam-se ao cheiro.
+VocÃªs habituam-se ao cheiro.
 
 123
 00:10:42,201 --> 00:10:43,631
-Olá!
+OlÃ¡!
 
 124
 00:10:44,578 --> 00:10:47,747
-Aqui está ela.
+Aqui estÃ¡ ela.
 O meu maior triunfo.
 
 125
@@ -559,11 +558,11 @@ Que casinha bonita.
 
 128
 00:10:53,712 --> 00:10:55,226
-Tão pitoresca, não é?
+TÃ£o pitoresca, nÃ£o Ã©?
 
 129
 00:10:55,406 --> 00:10:57,382
-Claro que já soubeste do Cinna.
+Claro que jÃ¡ soubeste do Cinna.
 
 130
 00:10:57,383 --> 00:10:58,675
@@ -571,18 +570,18 @@ O que aconteceu ao Cinna?
 
 131
 00:10:58,676 --> 00:11:03,096
-Minha querida. Ele é uma estrela
-da moda. És a musa dele.
+Minha querida. Ele Ã© uma estrela
+da moda. Ã‰s a musa dele.
 
 132
 00:11:03,097 --> 00:11:05,265
-Todos no Capitólio
+Todos no CapitÃ³lio
 usam roupas dele.
 
 133
 00:11:05,266 --> 00:11:07,154
 - Todos!
-- Todos, não.
+- Todos, nÃ£o.
 
 134
 00:11:08,894 --> 00:11:10,700
@@ -594,7 +593,7 @@ Katniss?
 
 136
 00:11:13,941 --> 00:11:16,234
-Katniss, é a tua irmã?
+Katniss, Ã© a tua irmÃ£?
 
 137
 00:11:16,235 --> 00:11:17,443
@@ -602,11 +601,11 @@ Querida!
 
 138
 00:11:17,444 --> 00:11:18,695
-Estás bem?
+EstÃ¡s bem?
 
 139
 00:11:18,696 --> 00:11:19,862
-Que adorável!
+Que adorÃ¡vel!
 
 140
 00:11:19,863 --> 00:11:21,919
@@ -624,12 +623,12 @@ Bem-vindos!
 
 143
 00:11:30,791 --> 00:11:33,918
-No ano passado, os Septuagésimos
+No ano passado, os SeptuagÃ©simos
 Quartos, Jogos da Fome,
 
 144
 00:11:33,919 --> 00:11:36,767
-trouxeram a maior história
+trouxeram a maior histÃ³ria
 de amor do nosso tempo.
 
 145
@@ -644,21 +643,21 @@ a perder um ao outro.
 
 147
 00:11:43,804 --> 00:11:47,111
-Enquanto nação,
-partilhámos a agonia.
+Enquanto naÃ§Ã£o,
+partilhÃ¡mos a agonia.
 
 148
 00:11:47,391 --> 00:11:51,477
-Mas tivemos tão pouco tempo para
+Mas tivemos tÃ£o pouco tempo para
 nos deleitarmos na alegria deles.
 
 149
 00:11:51,478 --> 00:11:53,284
-Está na hora!
+EstÃ¡ na hora!
 
 150
 00:11:53,814 --> 00:11:56,787
-Ela está pronta, está linda.
+Ela estÃ¡ pronta, estÃ¡ linda.
 Temos de alimentar o monstro.
 
 151
@@ -676,17 +675,17 @@ ter com os nossos pombinhos.
 
 154
 00:12:00,721 --> 00:12:02,055
-Estás animada.
-Estás apaixonada.
+EstÃ¡s animada.
+EstÃ¡s apaixonada.
 
 155
 00:12:02,056 --> 00:12:05,780
-Um grande sorriso para a câmara
-em três... dois... um.
+Um grande sorriso para a cÃ¢mara
+em trÃªs... dois... um.
 
 156
 00:12:07,077 --> 00:12:08,786
-Ali está ela, Katniss Everdeen,
+Ali estÃ¡ ela, Katniss Everdeen,
 
 157
 00:12:08,787 --> 00:12:10,134
@@ -694,7 +693,7 @@ a Rapariga em Chamas!
 
 158
 00:12:16,837 --> 00:12:19,589
-E ali está ele, Peeta Mellark,
+E ali estÃ¡ ele, Peeta Mellark,
 
 159
 00:12:19,590 --> 00:12:21,395
@@ -702,7 +701,7 @@ o padeiro.
 
 160
 00:12:29,975 --> 00:12:31,989
-Problemas no paraíso.
+Problemas no paraÃ­so.
 
 161
 00:12:32,436 --> 00:12:34,325
@@ -710,7 +709,7 @@ Espero que estejam bem.
 
 162
 00:12:38,776 --> 00:12:39,901
-Alguém em casa?
+AlguÃ©m em casa?
 
 163
 00:12:39,902 --> 00:12:41,666
@@ -722,13 +721,13 @@ Desculpe, Caesar.
 
 165
 00:12:44,031 --> 00:12:47,116
-Não, por favor. Está tudo bem.
-É o vosso dia.
+NÃ£o, por favor. EstÃ¡ tudo bem.
+Ã‰ o vosso dia.
 
 166
 00:12:47,117 --> 00:12:49,632
-É o vosso dia.
-Como estão?
+Ã‰ o vosso dia.
+Como estÃ£o?
 
 167
 00:12:50,454 --> 00:12:52,009
@@ -736,26 +735,26 @@ Estamos bem.
 
 168
 00:12:53,540 --> 00:12:55,778
-Só isso? Só recebemos isso?
+SÃ³ isso? SÃ³ recebemos isso?
 "Estamos bem".
 
 169
 00:12:55,779 --> 00:12:59,545
-De repente, tão calados.
-Peeta, dá-me alguns pormenores.
+De repente, tÃ£o calados.
+Peeta, dÃ¡-me alguns pormenores.
 
 170
 00:13:02,244 --> 00:13:05,718
-As coisas estão...
-As coisas estão bem aqui no 12.
+As coisas estÃ£o...
+As coisas estÃ£o bem aqui no 12.
 
 171
 00:13:06,832 --> 00:13:08,625
-Graças à generosidade do Capitólio,
+GraÃ§as Ã  generosidade do CapitÃ³lio,
 
 172
 00:13:08,626 --> 00:13:10,306
-nunca estivemos tão próximos.
+nunca estivemos tÃ£o prÃ³ximos.
 
 173
 00:13:10,502 --> 00:13:12,892
@@ -763,7 +762,7 @@ nunca estivemos tão próximos.
 
 174
 00:13:13,756 --> 00:13:14,964
-Fantástico.
+FantÃ¡stico.
 
 175
 00:13:14,965 --> 00:13:16,674
@@ -771,7 +770,7 @@ Vamos acompanhar-vos aos dois
 
 176
 00:13:16,675 --> 00:13:18,426
-durante a Digressão Triunfal.
+durante a DigressÃ£o Triunfal.
 
 177
 00:13:18,427 --> 00:13:19,510
@@ -796,7 +795,7 @@ Fingiste bem.
 
 182
 00:13:30,189 --> 00:13:31,689
-Tu também.
+Tu tambÃ©m.
 
 183
 00:13:31,690 --> 00:13:34,330
@@ -805,7 +804,7 @@ que o beijo era real.
 
 184
 00:13:34,943 --> 00:13:37,195
-Vamos, crianças, temos horários!
+Vamos, crianÃ§as, temos horÃ¡rios!
 
 185
 00:13:37,196 --> 00:13:38,834
@@ -839,7 +838,7 @@ Exactamente.
 
 192
 00:13:53,384 --> 00:13:55,552
-A agenda está um pouco apertada,
+A agenda estÃ¡ um pouco apertada,
 
 193
 00:13:55,553 --> 00:13:57,012
@@ -847,33 +846,33 @@ A agenda está um pouco apertada,
 
 194
 00:13:57,013 --> 00:13:59,472
-na maioria festas e celebrações,
+na maioria festas e celebraÃ§Ãµes,
 
 195
 00:13:59,473 --> 00:14:02,559
-fãs para cumprimentar
+fÃ£s para cumprimentar
 em cada paragem.
 
 196
 00:14:02,560 --> 00:14:05,116
-E depois chegaremos ao Capitólio.
+E depois chegaremos ao CapitÃ³lio.
 
 197
 00:14:05,354 --> 00:14:07,063
-Tudo o que têm de fazer
-é discursar um pouco,
+Tudo o que tÃªm de fazer
+Ã© discursar um pouco,
 
 198
 00:14:07,064 --> 00:14:08,398
-acenar à multidão,
+acenar Ã  multidÃ£o,
 
 199
 00:14:08,399 --> 00:14:10,650
-e desfrutar da atenção.
+e desfrutar da atenÃ§Ã£o.
 
 200
 00:14:10,651 --> 00:14:12,040
-Vocês merecem.
+VocÃªs merecem.
 
 201
 00:14:12,069 --> 00:14:14,904
@@ -895,12 +894,12 @@ Minha jovem...
 
 205
 00:14:46,796 --> 00:14:48,756
-Não estou com disposição
-para ouvir um sermão.
+NÃ£o estou com disposiÃ§Ã£o
+para ouvir um sermÃ£o.
 
 206
 00:14:48,757 --> 00:14:51,230
-Depois pedirei desculpa à Effie.
+Depois pedirei desculpa Ã  Effie.
 
 207
 00:14:54,263 --> 00:14:55,305
@@ -908,8 +907,8 @@ Pensei que eras o Haymitch.
 
 208
 00:14:55,306 --> 00:14:57,974
-Não tens de pedir
-desculpa a ninguém.
+NÃ£o tens de pedir
+desculpa a ninguÃ©m.
 
 209
 00:14:57,975 --> 00:14:59,280
@@ -917,7 +916,7 @@ Incluindo a mim.
 
 210
 00:15:00,561 --> 00:15:01,978
-Sei que não é justo
+Sei que nÃ£o Ã© justo
 da minha parte
 
 211
@@ -932,8 +931,8 @@ Sei disso.
 
 213
 00:15:10,446 --> 00:15:12,280
-Mas não consigo fingir
-em frente às câmaras
+Mas nÃ£o consigo fingir
+em frente Ã s cÃ¢maras
 
 214
 00:15:12,281 --> 00:15:15,421
@@ -951,7 +950,7 @@ posso deixar de agir assim.
 
 217
 00:15:22,124 --> 00:15:26,432
-E talvez então...
+E talvez entÃ£o...
 possamos ser amigos.
 
 218
@@ -961,17 +960,17 @@ coisa como amiga.
 
 219
 00:15:29,965 --> 00:15:32,480
-Para começar,
-conhecer a pessoa é uma ajuda.
+Para comeÃ§ar,
+conhecer a pessoa Ã© uma ajuda.
 
 220
 00:15:33,093 --> 00:15:34,427
-Não sei quase nada sobre ti,
+NÃ£o sei quase nada sobre ti,
 
 221
 00:15:34,428 --> 00:15:36,901
-excepto que és teimosa
-e ágil com o arco.
+excepto que Ã©s teimosa
+e Ã¡gil com o arco.
 
 222
 00:15:37,014 --> 00:15:38,848
@@ -979,12 +978,12 @@ Isso praticamente resume tudo.
 
 223
 00:15:38,849 --> 00:15:41,601
-Não, há mais para além disso,
-simplesmente não queres dizer.
+NÃ£o, hÃ¡ mais para alÃ©m disso,
+simplesmente nÃ£o queres dizer.
 
 224
 00:15:41,602 --> 00:15:43,102
-É como disse...
+Ã‰ como disse...
 
 225
 00:15:43,103 --> 00:15:46,022
@@ -1003,7 +1002,7 @@ as coisas profundas.
 
 228
 00:15:50,194 --> 00:15:51,319
-Como o quê?
+Como o quÃª?
 
 229
 00:15:51,320 --> 00:15:52,667
@@ -1011,7 +1010,7 @@ Como...
 
 230
 00:15:53,364 --> 00:15:54,489
-Qual é a tua cor preferida?
+Qual Ã© a tua cor preferida?
 
 231
 00:15:54,490 --> 00:15:56,003
@@ -1019,7 +1018,7 @@ Agora pisaste a linha.
 
 232
 00:15:58,160 --> 00:15:59,966
-A sério, qual é?
+A sÃ©rio, qual Ã©?
 
 233
 00:16:01,997 --> 00:16:03,344
@@ -1036,12 +1035,12 @@ Como o cabelo da Effie?
 
 236
 00:16:08,295 --> 00:16:10,713
-Não, esse laranja não.
+NÃ£o, esse laranja nÃ£o.
 
 237
 00:16:10,714 --> 00:16:14,355
 Mais como o laranja
-do pôr-do-sol.
+do pÃ´r-do-sol.
 
 238
 00:16:27,564 --> 00:16:28,869
@@ -1049,7 +1048,7 @@ Viste aquilo?
 
 239
 00:16:29,566 --> 00:16:30,871
-O quê?
+O quÃª?
 
 240
 00:16:54,258 --> 00:16:56,063
@@ -1057,21 +1056,21 @@ Nunca...
 
 241
 00:16:57,052 --> 00:16:59,233
-Isto não é muito festivo!
+Isto nÃ£o Ã© muito festivo!
 
 242
 00:17:00,264 --> 00:17:02,849
-O Presidente fará alguns
-comentários introdutórios
+O Presidente farÃ¡ alguns
+comentÃ¡rios introdutÃ³rios
 
 243
 00:17:02,850 --> 00:17:05,018
-e vocês terão de dizer
+e vocÃªs terÃ£o de dizer
 algumas palavras.
 
 244
 00:17:05,019 --> 00:17:07,186
-É costume fazer
+Ã‰ costume fazer
 um breve louvor
 
 245
@@ -1085,7 +1084,7 @@ foram o Thresh e a Rue.
 
 247
 00:17:13,402 --> 00:17:15,249
-Aqui estão os discursos.
+Aqui estÃ£o os discursos.
 
 248
 00:17:18,282 --> 00:17:20,283
@@ -1101,7 +1100,7 @@ Senhoras e senhores,
 
 251
 00:17:22,786 --> 00:17:26,052
-os Vencedores dos Septuagésimos
+os Vencedores dos SeptuagÃ©simos
 Quartos, Jogos da Fome:
 
 252
@@ -1116,7 +1115,7 @@ Sorriam, sorriam!
 254
 00:17:31,420 --> 00:17:33,351
 Mantenham-se direitos.
-Estão ao vivo.
+EstÃ£o ao vivo.
 
 255
 00:17:41,487 --> 00:17:43,126
@@ -1129,7 +1128,7 @@ estar aqui convosco hoje.
 
 257
 00:17:47,660 --> 00:17:51,092
-E por estar com as famílias
+E por estar com as famÃ­lias
 dos Tributos derrubados.
 
 258
@@ -1147,7 +1146,7 @@ Embora tenham lutado...
 
 261
 00:18:05,678 --> 00:18:08,054
-com dignidade, até ao fim,
+com dignidade, atÃ© ao fim,
 
 262
 00:18:08,055 --> 00:18:10,653
@@ -1160,11 +1159,11 @@ eram muito jovens.
 264
 00:18:15,688 --> 00:18:18,327
 Mas as nossas vidas
-não se medem apenas em anos,
+nÃ£o se medem apenas em anos,
 
 265
 00:18:19,024 --> 00:18:23,041
-mas também pelas vidas das pessoas
+mas tambÃ©m pelas vidas das pessoas
 que tocamos em nosso redor.
 
 266
@@ -1182,7 +1181,7 @@ e sem o Thresh,
 
 269
 00:18:35,374 --> 00:18:37,584
-não estaríamos aqui hoje.
+nÃ£o estarÃ­amos aqui hoje.
 
 270
 00:18:37,585 --> 00:18:39,711
@@ -1190,17 +1189,17 @@ Em reconhecimento a isso,
 
 271
 00:18:39,712 --> 00:18:43,352
-sabendo que ninguém poderá
+sabendo que ninguÃ©m poderÃ¡
 compensar a vossa perda,
 
 272
 00:18:44,091 --> 00:18:46,760
-gostaríamos de doar
-um mês dos nossos ganhos,
+gostarÃ­amos de doar
+um mÃªs dos nossos ganhos,
 
 273
 00:18:46,761 --> 00:18:49,387
-às famílias dos Tributos,
+Ã s famÃ­lias dos Tributos,
 todos os anos,
 
 274
@@ -1217,11 +1216,11 @@ Ele pode fazer isso?
 
 277
 00:18:55,895 --> 00:18:58,367
-Não pode, mas fez.
+NÃ£o pode, mas fez.
 
 278
 00:18:58,397 --> 00:19:01,370
-Porque não se cingiu
+Porque nÃ£o se cingiu
 ao discurso?
 
 279
@@ -1234,7 +1233,7 @@ Queria apenas dizer que,
 
 281
 00:19:18,422 --> 00:19:22,021
-não conhecia o Thresh,
+nÃ£o conhecia o Thresh,
 falei com ele uma vez.
 
 282
@@ -1244,11 +1243,11 @@ Ele podia ter-me morto, mas,
 283
 00:19:23,260 --> 00:19:25,691
 em vez disso,
-mostrou misericórdia.
+mostrou misericÃ³rdia.
 
 284
 00:19:26,513 --> 00:19:29,570
-É uma dívida que jamais
+Ã‰ uma dÃ­vida que jamais
 serei capaz de pagar.
 
 285
@@ -1257,21 +1256,21 @@ A Rue, eu conhecia.
 
 286
 00:19:36,106 --> 00:19:38,829
-Não era apenas minha aliada,
+NÃ£o era apenas minha aliada,
 era minha amiga.
 
 287
 00:19:41,445 --> 00:19:46,837
 Vejo-a... nas flores que crescem
-no prado junto à minha casa.
+no prado junto Ã  minha casa.
 
 288
 00:19:47,618 --> 00:19:50,049
-Ouço-a no canto do Mimo-gaio.
+OuÃ§o-a no canto do Mimo-gaio.
 
 289
 00:19:52,247 --> 00:19:54,887
-Vejo-a na minha irmã Prim.
+Vejo-a na minha irmÃ£ Prim.
 
 290
 00:19:57,776 --> 00:19:59,749
@@ -1279,11 +1278,11 @@ Ela era demasiado jovem.
 
 291
 00:20:01,447 --> 00:20:03,211
-Demasiado amável.
+Demasiado amÃ¡vel.
 
 292
 00:20:05,784 --> 00:20:07,798
-E não consegui salvá-la.
+E nÃ£o consegui salvÃ¡-la.
 
 293
 00:20:10,497 --> 00:20:12,303
@@ -1291,7 +1290,7 @@ Desculpem-me.
 
 294
 00:20:37,942 --> 00:20:39,288
-Não! Não!
+NÃ£o! NÃ£o!
 
 295
 00:20:39,610 --> 00:20:41,152
@@ -1299,31 +1298,31 @@ Esperem! Esperem!
 
 296
 00:20:41,153 --> 00:20:43,196
-Não! Soltem-no!
+NÃ£o! Soltem-no!
 Soltem-no!
 
 297
 00:20:43,197 --> 00:20:45,865
-Não! Larga-me!
+NÃ£o! Larga-me!
 Por favor, soltem-no!
 
 298
 00:20:45,866 --> 00:20:50,508
-Não! Não!
+NÃ£o! NÃ£o!
 Soltem-no!
 
 299
 00:20:53,040 --> 00:20:55,166
 Tu!
-Não, não, não!
+NÃ£o, nÃ£o, nÃ£o!
 
 300
 00:20:55,167 --> 00:20:57,168
-Anda cá! Pára!
+Anda cÃ¡! PÃ¡ra!
 
 301
 00:20:57,169 --> 00:20:58,544
-Pára. Pára!
+PÃ¡ra. PÃ¡ra!
 
 302
 00:20:58,545 --> 00:20:59,796
@@ -1344,13 +1343,13 @@ nunca vi uma coisa...
 
 306
 00:21:11,141 --> 00:21:13,226
-Vocês os dois tem
+VocÃªs os dois tem
 uma tarefa muito simples.
 
 307
 00:21:13,227 --> 00:21:14,352
-Não queria
-que ninguém morresse,
+NÃ£o queria
+que ninguÃ©m morresse,
 
 308
 00:21:14,353 --> 00:21:15,395
@@ -1358,8 +1357,8 @@ ele tem de saber isso.
 
 309
 00:21:15,396 --> 00:21:17,188
-O que estás a dizer?
-Quem tem de saber o quê?
+O que estÃ¡s a dizer?
+Quem tem de saber o quÃª?
 
 310
 00:21:17,189 --> 00:21:19,399
@@ -1368,18 +1367,18 @@ Ele visitou-me.
 
 311
 00:21:19,400 --> 00:21:21,401
-Está preocupado com
+EstÃ¡ preocupado com
 a revolta nos Distritos.
 
 312
 00:21:21,402 --> 00:21:24,404
-Acha que não acreditam
-na nossa história.
+Acha que nÃ£o acreditam
+na nossa histÃ³ria.
 
 313
 00:21:24,405 --> 00:21:26,572
-Então quer que
-os faças acreditar?
+EntÃ£o quer que
+os faÃ§as acreditar?
 
 314
 00:21:26,573 --> 00:21:27,824
@@ -1397,16 +1396,16 @@ dar-lhes o nosso dinheiro.
 
 317
 00:21:30,661 --> 00:21:32,203
-Desculpa, não sabia o que fazer.
+Desculpa, nÃ£o sabia o que fazer.
 
 318
 00:21:32,204 --> 00:21:33,605
-Ele ameaçou
-matar a minha família.
+Ele ameaÃ§ou
+matar a minha famÃ­lia.
 
 319
 00:21:33,606 --> 00:21:35,248
-Eu também tenho família!
+Eu tambÃ©m tenho famÃ­lia!
 
 320
 00:21:35,249 --> 00:21:36,774
@@ -1445,21 +1444,21 @@ Acorda, rapariga.
 
 328
 00:21:51,348 --> 00:21:53,516
-Esta jornada não acaba
+Esta jornada nÃ£o acaba
 quando voltares para casa.
 
 329
 00:21:53,517 --> 00:21:56,073
-Nunca sairás deste comboio.
+Nunca sairÃ¡s deste comboio.
 
 330
 00:21:57,187 --> 00:21:59,397
-Vocês agora são mentores.
+VocÃªs agora sÃ£o mentores.
 
 331
 00:21:59,398 --> 00:22:02,025
 Significa que a cada ano
-vão arrastar-vos
+vÃ£o arrastar-vos
 
 332
 00:22:02,026 --> 00:22:05,028
@@ -1473,27 +1472,27 @@ torna-se na vida deles.
 
 334
 00:22:08,407 --> 00:22:11,034
-A partir de agora vocês
-vão servir de distracção,
+A partir de agora vocÃªs
+vÃ£o servir de distracÃ§Ã£o,
 
 335
 00:22:11,035 --> 00:22:13,924
-para que as pessoas esqueçam
+para que as pessoas esqueÃ§am
 os verdadeiros problemas.
 
 336
 00:22:14,038 --> 00:22:15,926
-- Então o que fazemos?
-- Vão sorrir.
+- EntÃ£o o que fazemos?
+- VÃ£o sorrir.
 
 337
 00:22:16,248 --> 00:22:19,430
-Vão ler os discursos
+VÃ£o ler os discursos
 que a Effie escrever.
 
 338
 00:22:19,752 --> 00:22:22,253
-E vão viver felizes para sempre.
+E vÃ£o viver felizes para sempre.
 
 339
 00:22:22,254 --> 00:22:23,934
@@ -1506,7 +1505,7 @@ Conseguem?
 
 341
 00:22:28,594 --> 00:22:30,066
-Anda cá.
+Anda cÃ¡.
 
 342
 00:22:36,810 --> 00:22:40,284
@@ -1516,11 +1515,11 @@ Prometo.
 343
 00:22:41,774 --> 00:22:44,609
 A Katniss e eu, queremos partilhar
-a nossa vitória convosco.
+a nossa vitÃ³ria convosco.
 
 344
 00:22:44,610 --> 00:22:45,985
-E a nossa gratidão ao Capitólio
+E a nossa gratidÃ£o ao CapitÃ³lio
 
 345
 00:22:45,986 --> 00:22:47,583
@@ -1528,19 +1527,19 @@ por ter nos reunido.
 
 346
 00:22:47,821 --> 00:22:49,405
-Foi o vínculo de amor,
+Foi o vÃ­nculo de amor,
 
 347
 00:22:49,406 --> 00:22:51,616
-forjado no princípio dos Jogos,
+forjado no princÃ­pio dos Jogos,
 
 348
 00:22:51,617 --> 00:22:53,326
-foi o nosso maior prémio.
+foi o nosso maior prÃ©mio.
 
 349
 00:22:53,327 --> 00:22:55,244
-Pois é o verdadeiro amor
+Pois Ã© o verdadeiro amor
 
 350
 00:22:55,245 --> 00:22:57,663
@@ -1549,16 +1548,16 @@ as dificuldades,
 
 351
 00:22:57,664 --> 00:22:59,207
-que cura o coração,
+que cura o coraÃ§Ã£o,
 
 352
 00:22:59,208 --> 00:23:02,515
-que afasta a solidão
-e dá sentido às nossas vidas.
+que afasta a solidÃ£o
+e dÃ¡ sentido Ã s nossas vidas.
 
 353
 00:23:03,253 --> 00:23:06,881
-Também queremos partilhar
+TambÃ©m queremos partilhar
 o nosso pesar pelas vossas perdas.
 
 354
@@ -1568,11 +1567,11 @@ Os Tributos deste...
 355
 00:23:17,142 --> 00:23:20,269
 Os Tributos deste Distrito
-reinarão como nobres guerreiros,
+reinarÃ£o como nobres guerreiros,
 
 356
 00:23:20,270 --> 00:23:21,854
-ao honraram as suas famílias
+ao honraram as suas famÃ­lias
 
 357
 00:23:21,855 --> 00:23:23,231
@@ -1585,7 +1584,7 @@ vencedores e vencidos,
 
 359
 00:23:27,277 --> 00:23:29,375
-ao serviço de um ideal comum.
+ao serviÃ§o de um ideal comum.
 
 360
 00:23:31,573 --> 00:23:32,657
@@ -1602,8 +1601,8 @@ Foi apenas um pesadelo, desculpa.
 
 363
 00:23:45,963 --> 00:23:48,060
-Não há problema.
-Também os tenho.
+NÃ£o hÃ¡ problema.
+TambÃ©m os tenho.
 
 364
 00:23:49,550 --> 00:23:50,938
@@ -1635,16 +1634,16 @@ vencedores e vencidos,
 
 371
 00:24:17,161 --> 00:24:19,787
-A SORTE NÃO ESTÁ CONNOSCO!
-ao serviço de um ideal comum.
+A SORTE NÃƒO ESTÃ CONNOSCO!
+ao serviÃ§o de um ideal comum.
 
 372
 00:24:19,788 --> 00:24:21,747
-O poder e a glória
+O poder e a glÃ³ria
 
 373
 00:24:21,748 --> 00:24:23,107
-- do Capitólio.
+- do CapitÃ³lio.
 - Larguem os discursos!
 
 374
@@ -1653,36 +1652,36 @@ Digam-nos o que realmente pensam!
 
 375
 00:24:24,710 --> 00:24:29,727
-Panem hoje, Panem amanhã,
+Panem hoje, Panem amanhÃ£,
 Panem para sempre.
 
 376
 00:24:41,810 --> 00:24:44,241
-O teu cabelo está lindo, querida.
+O teu cabelo estÃ¡ lindo, querida.
 
 377
 00:24:44,688 --> 00:24:47,161
-Quando começaste
-a penteá-lo assim?
+Quando comeÃ§aste
+a penteÃ¡-lo assim?
 
 378
 00:24:47,983 --> 00:24:51,165
 Hoje em dia, todas o penteiam
-assim na escola, Avô.
+assim na escola, AvÃ´.
 
 379
 00:24:54,656 --> 00:24:56,879
-O Snow está a vigiar-nos.
+O Snow estÃ¡ a vigiar-nos.
 
 380
 00:24:57,034 --> 00:24:59,285
-Se ele quer que vocês
-apazigúem os Distritos,
+Se ele quer que vocÃªs
+apazigÃºem os Distritos,
 
 381
 00:24:59,286 --> 00:25:01,537
 garanto-vos
-que não está feliz.
+que nÃ£o estÃ¡ feliz.
 
 382
 00:25:01,538 --> 00:25:02,830
@@ -1704,19 +1703,19 @@ quando o vires daqui a dois dias.
 
 386
 00:25:11,381 --> 00:25:12,882
-Estou aberto a sugestões.
+Estou aberto a sugestÃµes.
 
 387
 00:25:12,883 --> 00:25:14,730
-Podíamos casar-nos.
+PodÃ­amos casar-nos.
 
 388
 00:25:15,260 --> 00:25:16,982
-Não estás a ajudar.
+NÃ£o estÃ¡s a ajudar.
 
 389
 00:25:17,012 --> 00:25:18,651
-Falo a sério.
+Falo a sÃ©rio.
 
 390
 00:25:19,389 --> 00:25:21,557
@@ -1726,12 +1725,12 @@ neste comboio para sempre,
 391
 00:25:21,558 --> 00:25:24,490
 vai acabar por acontecer.
-Porque não agora?
+Porque nÃ£o agora?
 
 392
 00:25:27,105 --> 00:25:30,204
-Seria uma afirmação,
-sem dúvida.
+Seria uma afirmaÃ§Ã£o,
+sem dÃºvida.
 
 393
 00:25:32,069 --> 00:25:34,250
@@ -1739,18 +1738,18 @@ Sim, claro, vamos a isso.
 
 394
 00:25:38,992 --> 00:25:41,410
-Quando pensávamos que as coisas
-não podiam ficar mais excitantes
+Quando pensÃ¡vamos que as coisas
+nÃ£o podiam ficar mais excitantes
 
 395
 00:25:41,411 --> 00:25:44,080
-quando chegamos perto do Septuagésimo
-Quinto aniversário, dos Jogos da Fome,
+quando chegamos perto do SeptuagÃ©simo
+Quinto aniversÃ¡rio, dos Jogos da Fome,
 
 396
 00:25:44,081 --> 00:25:47,471
 os nossos apaixonados letais...
-- a minha expressão favorita -
+- a minha expressÃ£o favorita -
 
 397
 00:25:48,418 --> 00:25:53,422
@@ -1768,7 +1767,7 @@ para os amantes desafortunados.
 
 400
 00:26:03,767 --> 00:26:05,935
-São lindos!
+SÃ£o lindos!
 Lindos!
 
 401
@@ -1777,16 +1776,16 @@ E esta noite,
 
 402
 00:26:08,021 --> 00:26:12,079
-a digressão que começou
+a digressÃ£o que comeÃ§ou
 no vazio do Distrito 12,
 
 403
 00:26:12,192 --> 00:26:14,068
-terminará onde?
+terminarÃ¡ onde?
 
 404
 00:26:14,069 --> 00:26:18,447
-O Palácio Presidencial.
+O PalÃ¡cio Presidencial.
 A festa do ano.
 
 405
@@ -1800,11 +1799,11 @@ Estou a falar contigo, Katniss.
 
 407
 00:26:25,289 --> 00:26:28,749
-Haverá fotógrafos, entrevistas,
+HaverÃ¡ fotÃ³grafos, entrevistas,
 
 408
 00:26:28,750 --> 00:26:32,837
-todos estarão cá
+todos estarÃ£o cÃ¡
 para vos celebrar,
 
 409
@@ -1817,11 +1816,11 @@ Absorvam tudo, meninos.
 
 411
 00:26:42,139 --> 00:26:44,098
-É tudo para vocês.
+Ã‰ tudo para vocÃªs.
 
 412
 00:26:44,099 --> 00:26:47,323
-- É aconchegante.
+- Ã‰ aconchegante.
 - Atitude!
 
 413
@@ -1834,7 +1833,7 @@ Vamos.
 
 415
 00:26:54,901 --> 00:26:57,791
-Com licença.
+Com licenÃ§a.
 
 416
 00:27:05,203 --> 00:27:06,508
@@ -1842,7 +1841,7 @@ Venham.
 
 417
 00:27:10,876 --> 00:27:12,598
-Dêem as mãos.
+DÃªem as mÃ£os.
 
 418
 00:27:16,423 --> 00:27:18,758
@@ -1851,12 +1850,12 @@ Toda em mogno.
 
 419
 00:27:18,759 --> 00:27:20,051
-Olá, olá!
+OlÃ¡, olÃ¡!
 
 420
 00:27:20,052 --> 00:27:22,107
-Ainda não, ainda não.
-Não, não, não.
+Ainda nÃ£o, ainda nÃ£o.
+NÃ£o, nÃ£o, nÃ£o.
 
 421
 00:27:22,220 --> 00:27:23,525
@@ -1864,7 +1863,7 @@ Cortinas!
 
 422
 00:27:24,056 --> 00:27:28,238
-Todos os que são alguém estão cá.
+Todos os que sÃ£o alguÃ©m estÃ£o cÃ¡.
 E todos querem conhecer-vos.
 
 423
@@ -1874,20 +1873,20 @@ Flavius! Octavia!
 424
 00:27:38,362 --> 00:27:40,988
 Experimenta um destes.
-Estão divinos.
+EstÃ£o divinos.
 
 425
 00:27:40,989 --> 00:27:42,711
-Não consigo comer mais nada.
+NÃ£o consigo comer mais nada.
 
 426
 00:27:42,783 --> 00:27:44,672
 - Toma.
-- O que é?
+- O que Ã©?
 
 427
 00:27:44,701 --> 00:27:47,383
-É para quando ficas cheio.
+Ã‰ para quando ficas cheio.
 
 428
 00:27:47,454 --> 00:27:50,873
@@ -1901,7 +1900,7 @@ poderias provar tudo?
 
 430
 00:27:54,795 --> 00:27:57,393
-Acho que é hora de dançar.
+Acho que Ã© hora de danÃ§ar.
 
 431
 00:27:57,673 --> 00:27:59,103
@@ -1909,7 +1908,7 @@ Katniss?
 
 432
 00:28:10,018 --> 00:28:12,032
-As pessoas estão famintas no 12.
+As pessoas estÃ£o famintas no 12.
 
 433
 00:28:12,187 --> 00:28:15,147
@@ -1921,7 +1920,7 @@ Katniss? Peeta.
 
 435
 00:28:16,400 --> 00:28:21,696
-Este é o Plutarch Heavensbee.
+Este Ã© o Plutarch Heavensbee.
 Chefe dos Produtores dos Jogos.
 
 436
@@ -1930,7 +1929,7 @@ Sucessor do Seneca Crane.
 
 437
 00:28:23,490 --> 00:28:25,963
-É difícil superá-lo.
+Ã‰ difÃ­cil superÃ¡-lo.
 
 438
 00:28:26,243 --> 00:28:27,548
@@ -1942,16 +1941,16 @@ Posso?
 
 440
 00:28:31,206 --> 00:28:32,511
-Faça favor.
+FaÃ§a favor.
 
 441
 00:28:41,133 --> 00:28:45,232
-- Estás a gostar da festa?
-- É um pouco exagerada.
+- EstÃ¡s a gostar da festa?
+- Ã‰ um pouco exagerada.
 
 442
 00:28:45,929 --> 00:28:47,776
-É chocante.
+Ã‰ chocante.
 
 443
 00:28:48,849 --> 00:28:52,823
@@ -1960,17 +1959,17 @@ morais, pode ser divertida.
 
 444
 00:28:53,687 --> 00:28:55,659
-Está a divertir-se?
+EstÃ¡ a divertir-se?
 
 445
 00:28:56,106 --> 00:28:58,954
 Sou o Chefe dos Produtores dos Jogos.
-A diversão é o meu trabalho.
+A diversÃ£o Ã© o meu trabalho.
 
 446
 00:28:58,984 --> 00:29:02,624
 Pensei que tinha sido isso o que aconteceu
-ao Seneca Crane. Demasiada diversão.
+ao Seneca Crane. Demasiada diversÃ£o.
 
 447
 00:29:03,572 --> 00:29:07,755
@@ -1996,20 +1995,20 @@ mais seguro do mundo.
 
 452
 00:29:16,376 --> 00:29:18,640
-Então porque está aqui?
+EntÃ£o porque estÃ¡ aqui?
 
 453
 00:29:18,920 --> 00:29:21,685
-Pelo mesma razão que tu.
+Pelo mesma razÃ£o que tu.
 Voluntariei-me.
 
 454
 00:29:22,799 --> 00:29:24,104
-Porquê?
+PorquÃª?
 
 455
 00:29:24,634 --> 00:29:26,231
-Ambição.
+AmbiÃ§Ã£o.
 
 456
 00:29:27,804 --> 00:29:30,903
@@ -2018,7 +2017,7 @@ dar sentido aos Jogos.
 
 457
 00:29:31,600 --> 00:29:34,073
-Os Jogos não têm sentido algum.
+Os Jogos nÃ£o tÃªm sentido algum.
 
 458
 00:29:34,311 --> 00:29:36,241
@@ -2049,7 +2048,7 @@ Achas que o convencemos?
 
 464
 00:29:56,124 --> 00:29:58,138
-Não sei o que mais
+NÃ£o sei o que mais
 podemos fazer.
 
 465
@@ -2058,7 +2057,7 @@ Esta noite,
 
 466
 00:30:14,810 --> 00:30:17,741
-no último dia da sua digressão,
+no Ãºltimo dia da sua digressÃ£o,
 
 467
 00:30:18,313 --> 00:30:21,106
@@ -2072,15 +2071,15 @@ os nossos ideais,
 
 469
 00:30:26,112 --> 00:30:29,128
-de força e valor.
+de forÃ§a e valor.
 
 470
 00:30:30,534 --> 00:30:35,467
-E quero felicitá-los pessoalmente
+E quero felicitÃ¡-los pessoalmente
 
 471
 00:30:35,664 --> 00:30:38,929
-pelo anúncio do seu noivado.
+pelo anÃºncio do seu noivado.
 
 472
 00:30:42,337 --> 00:30:45,060
@@ -2088,7 +2087,7 @@ O vosso amor inspirou-nos.
 
 473
 00:30:45,882 --> 00:30:50,023
-E sei que continuará
+E sei que continuarÃ¡
 a inspirar-nos
 
 474
@@ -2102,21 +2101,21 @@ Olha para eles.
 
 476
 00:32:10,258 --> 00:32:12,551
-Ela não é quem eles pensam.
+Ela nÃ£o Ã© quem eles pensam.
 
 477
 00:32:12,552 --> 00:32:13,982
-Não é uma líder.
+NÃ£o Ã© uma lÃ­der.
 
 478
 00:32:14,220 --> 00:32:18,849
-- Só quer salvar a própria pele. Isso sim.
+- SÃ³ quer salvar a prÃ³pria pele. Isso sim.
 - Concordo consigo.
 
 479
 00:32:18,850 --> 00:32:22,353
-Ela tornou-se um símbolo
-de esperança para os rebeldes.
+Ela tornou-se um sÃ­mbolo
+de esperanÃ§a para os rebeldes.
 
 480
 00:32:22,354 --> 00:32:24,451
@@ -2133,32 +2132,32 @@ Na hora certa.
 
 483
 00:32:29,486 --> 00:32:32,376
-Jogadas e reacções.
-É a isso que temos de estar atentos.
+Jogadas e reacÃ§Ãµes.
+Ã‰ a isso que temos de estar atentos.
 
 484
 00:32:32,906 --> 00:32:35,866
-A Katniss Everdeen é um símbolo.
+A Katniss Everdeen Ã© um sÃ­mbolo.
 O Mimo-gaio deles.
 
 485
 00:32:35,867 --> 00:32:37,451
-Eles vêem-na como uma deles.
+Eles vÃªem-na como uma deles.
 
 486
 00:32:37,452 --> 00:32:40,008
 Temos de lhes mostrar
-que ela é uma de nós.
+que ela Ã© uma de nÃ³s.
 
 487
 00:32:40,205 --> 00:32:42,456
-Não temos de destruí-la.
-Só a sua imagem.
+NÃ£o temos de destruÃ­-la.
+SÃ³ a sua imagem.
 
 488
 00:32:42,457 --> 00:32:45,459
 - Deixamos o povo fazer o resto.
-- O que propões?
+- O que propÃµes?
 
 489
 00:32:45,460 --> 00:32:46,752
@@ -2166,12 +2165,12 @@ Feche os mercados negros,
 
 490
 00:32:46,753 --> 00:32:48,420
-tire-lhes o pouco que têm,
+tire-lhes o pouco que tÃªm,
 
 491
 00:32:48,421 --> 00:32:50,923
-aumente os açoitamentos
-e as execuções,
+aumente os aÃ§oitamentos
+e as execuÃ§Ãµes,
 
 492
 00:32:50,924 --> 00:32:54,690
@@ -2183,17 +2182,17 @@ O medo gera mais medo.
 
 494
 00:32:57,847 --> 00:33:01,058
-Não resultará. O medo não resulta
-enquanto tiverem esperança.
+NÃ£o resultarÃ¡. O medo nÃ£o resulta
+enquanto tiverem esperanÃ§a.
 
 495
 00:33:01,059 --> 00:33:03,852
 E a Katniss Everdeen
-está a dar-lhes esperança.
+estÃ¡ a dar-lhes esperanÃ§a.
 
 496
 00:33:03,853 --> 00:33:05,242
-Ela está noiva.
+Ela estÃ¡ noiva.
 
 497
 00:33:05,313 --> 00:33:06,689
@@ -2201,13 +2200,13 @@ Torne isso, o centro de tudo.
 
 498
 00:33:06,690 --> 00:33:09,441
-Que vestido ela usará?
-Açoitamentos.
+Que vestido ela usarÃ¡?
+AÃ§oitamentos.
 
 499
 00:33:09,442 --> 00:33:11,819
-Como será o bolo?
-Execuções.
+Como serÃ¡ o bolo?
+ExecuÃ§Ãµes.
 
 500
 00:33:11,820 --> 00:33:13,946
@@ -2222,11 +2221,11 @@ Esfregar-lhes na cara.
 502
 00:33:16,491 --> 00:33:18,964
 Mostre-lhes que ela
-é um de nós.
+Ã© um de nÃ³s.
 
 503
 00:33:19,411 --> 00:33:22,968
-Vão odiá-la tanto,
+VÃ£o odiÃ¡-la tanto,
 que ainda a matam para si.
 
 504
@@ -2235,7 +2234,7 @@ Brilhante.
 
 505
 00:33:38,179 --> 00:33:39,526
-Quando é que...
+Quando Ã© que...
 
 506
 00:33:45,937 --> 00:33:47,743
@@ -2248,7 +2247,7 @@ Para onde fugimos?
 508
 00:33:53,820 --> 00:33:55,821
 Para a floresta.
-Como sempre imaginámos.
+Como sempre imaginÃ¡mos.
 
 509
 00:33:55,822 --> 00:33:58,991
@@ -2257,7 +2256,7 @@ quando chegar a noite, estaremos longe.
 
 510
 00:33:58,992 --> 00:34:00,451
-Nós, quem?
+NÃ³s, quem?
 
 511
 00:34:00,452 --> 00:34:01,923
@@ -2265,44 +2264,44 @@ Tu, eu e o teu noivo?
 
 512
 00:34:02,454 --> 00:34:05,177
-Já não se trata
+JÃ¡ nÃ£o se trata
 de mim e do Peeta.
 
 513
 00:34:06,166 --> 00:34:07,721
-O Snow ameaçou matar-te.
+O Snow ameaÃ§ou matar-te.
 
 514
 00:34:09,419 --> 00:34:10,753
-Mais alguém?
+Mais alguÃ©m?
 
 515
 00:34:10,754 --> 00:34:12,629
-Ele não me deu exactamente
-uma cópia da lista,
+Ele nÃ£o me deu exactamente
+uma cÃ³pia da lista,
 
 516
 00:34:12,630 --> 00:34:15,132
-mas acho que as nossas famílias
-estão incluídas.
+mas acho que as nossas famÃ­lias
+estÃ£o incluÃ­das.
 
 517
 00:34:15,133 --> 00:34:16,842
-A não ser que te cases
+A nÃ£o ser que te cases
 com o Peeta?
 
 518
 00:34:16,843 --> 00:34:18,690
-Agora, não importa.
+Agora, nÃ£o importa.
 
 519
 00:34:18,762 --> 00:34:20,179
-Gale, nós conseguimos.
+Gale, nÃ³s conseguimos.
 
 520
 00:34:20,180 --> 00:34:23,362
-Tu mesmo disseste que conseguíamos,
-na manhã da Ceifa.
+Tu mesmo disseste que conseguÃ­amos,
+na manhÃ£ da Ceifa.
 
 521
 00:34:24,350 --> 00:34:25,864
@@ -2318,13 +2317,13 @@ Gale, sabes o que sinto por ti.
 
 524
 00:34:30,356 --> 00:34:33,025
-Mas não consigo sentir isso
-por ninguém, neste momento.
+Mas nÃ£o consigo sentir isso
+por ninguÃ©m, neste momento.
 
 525
 00:34:33,026 --> 00:34:34,234
 Desde a Ceifa,
-a única coisa que sinto,
+a Ãºnica coisa que sinto,
 
 526
 00:34:34,235 --> 00:34:36,028
@@ -2333,11 +2332,11 @@ em todos os momento,
 
 527
 00:34:36,029 --> 00:34:38,030
-é medo.
+Ã© medo.
 
 528
 00:34:38,031 --> 00:34:40,532
-Não há espaço
+NÃ£o hÃ¡ espaÃ§o
 para mais nada.
 
 529
@@ -2346,7 +2345,7 @@ Mas se conseguirmos fugir daqui,
 
 530
 00:34:42,494 --> 00:34:44,828
-se formos para um sítio
+se formos para um sÃ­tio
 seguro pode ser diferente.
 
 531
@@ -2356,15 +2355,15 @@ Eu podia ser diferente.
 532
 00:34:46,081 --> 00:34:47,539
 Achas que o Presidente
-está a fazer bluff?
+estÃ¡ a fazer bluff?
 
 533
 00:34:47,540 --> 00:34:49,513
-Não.
+NÃ£o.
 
 534
 00:34:50,502 --> 00:34:52,127
-Não com o que está
+NÃ£o com o que estÃ¡
 a acontecer nos Distritos.
 
 535
@@ -2378,7 +2377,7 @@ O que viste?
 537
 00:34:57,092 --> 00:35:00,385
 Haviam pessoas a lutar nas ruas,
-incêndios,
+incÃªndios,
 
 538
 00:35:00,386 --> 00:35:02,096
@@ -2391,7 +2390,7 @@ mas as pessoas...
 
 540
 00:35:03,973 --> 00:35:05,390
-O quê?
+O quÃª?
 O que estavam a fazer?
 
 541
@@ -2400,15 +2399,15 @@ Estavam a ripostar.
 
 542
 00:35:08,144 --> 00:35:09,699
-Está a acontecer.
+EstÃ¡ a acontecer.
 
 543
 00:35:10,480 --> 00:35:11,605
-Está finalmente a acontecer.
+EstÃ¡ finalmente a acontecer.
 
 544
 00:35:11,606 --> 00:35:14,149
-Deveríamos ter comido
+DeverÃ­amos ter comido
 as amoras na arena,
 
 545
@@ -2422,7 +2421,7 @@ e todos estariam a salvo.
 
 547
 00:35:18,321 --> 00:35:19,876
-A salvo de quê?
+A salvo de quÃª?
 
 548
 00:35:20,240 --> 00:35:22,324
@@ -2431,11 +2430,11 @@ Sermos escravos?
 
 549
 00:35:22,325 --> 00:35:24,005
-Mandar crianças para a Ceifa?
+Mandar crianÃ§as para a Ceifa?
 
 550
 00:35:24,119 --> 00:35:25,494
-Não magoaste ninguém,
+NÃ£o magoaste ninguÃ©m,
 Katniss.
 
 551
@@ -2444,12 +2443,12 @@ Deste-lhes uma oportunidade.
 
 552
 00:35:26,913 --> 00:35:29,928
-Só têm que ser suficientemente
+SÃ³ tÃªm que ser suficientemente
 corajosos para a aproveitar.
 
 553
 00:35:30,083 --> 00:35:32,459
-Já falam nas minas,
+JÃ¡ falam nas minas,
 querem lutar.
 
 554
@@ -2459,25 +2458,25 @@ antes que nos matem.
 
 555
 00:35:34,754 --> 00:35:36,171
-Vão matar-nos.
+VÃ£o matar-nos.
 
 556
 00:35:36,172 --> 00:35:38,799
-E as outras famílias?
+E as outras famÃ­lias?
 
 557
 00:35:38,800 --> 00:35:41,552
-As que vão ficar?
+As que vÃ£o ficar?
 O que lhes vai acontecer?
 
 558
 00:35:41,553 --> 00:35:42,845
-Estão a contar contigo, Katniss.
+EstÃ£o a contar contigo, Katniss.
 
 559
 00:35:42,846 --> 00:35:46,678
-Não quero que contem comigo.
-Não posso ajudá-los.
+NÃ£o quero que contem comigo.
+NÃ£o posso ajudÃ¡-los.
 
 560
 00:35:57,318 --> 00:35:59,416
@@ -2502,7 +2501,7 @@ Toca a trabalhar.
 565
 00:36:56,002 --> 00:36:57,682
 - Vamos! A mexer!
-- Não te afastes!
+- NÃ£o te afastes!
 
 566
 00:36:58,046 --> 00:36:59,338
@@ -2527,20 +2526,20 @@ Ripper!
 
 571
 00:37:41,339 --> 00:37:42,644
-Não!
+NÃ£o!
 
 572
 00:37:43,424 --> 00:37:44,729
 Solta-a!
-Pará!
+ParÃ¡!
 
 573
 00:37:47,220 --> 00:37:48,525
-Não!
+NÃ£o!
 
 574
 00:37:56,020 --> 00:37:57,951
-Para a praça.
+Para a praÃ§a.
 
 575
 00:38:05,071 --> 00:38:06,585
@@ -2552,11 +2551,11 @@ Segura assim.
 
 577
 00:38:32,056 --> 00:38:33,361
-Não!
+NÃ£o!
 
 578
 00:38:34,392 --> 00:38:36,156
-Não! Não!
+NÃ£o! NÃ£o!
 Par...
 
 579
@@ -2565,12 +2564,12 @@ Katniss!
 
 580
 00:38:43,901 --> 00:38:45,248
-Está tudo bem.
+EstÃ¡ tudo bem.
 
 581
 00:38:45,403 --> 00:38:47,876
 Por favor, vai-te embora.
-Está tudo bem.
+EstÃ¡ tudo bem.
 
 582
 00:38:53,828 --> 00:38:55,300
@@ -2582,7 +2581,7 @@ Queres outra?
 
 584
 00:38:58,291 --> 00:38:59,721
-Força.
+ForÃ§a.
 
 585
 00:39:00,960 --> 00:39:02,627
@@ -2591,12 +2590,12 @@ Força.
 
 586
 00:39:02,628 --> 00:39:05,297
-- Não vai querer disparar contra ela.
-- Que tal disparar contra vocês dois?
+- NÃ£o vai querer disparar contra ela.
+- Que tal disparar contra vocÃªs dois?
 
 587
 00:39:05,298 --> 00:39:07,466
-O Comandante, é novo aqui.
+O Comandante, Ã© novo aqui.
 
 588
 00:39:07,467 --> 00:39:10,093
@@ -2605,16 +2604,16 @@ estou a tentar ajudar.
 
 589
 00:39:10,094 --> 00:39:14,848
-Chamo-me Haymitch. Não a está
+Chamo-me Haymitch. NÃ£o a estÃ¡
 a reconhecer? Katniss Everdeen?
 
 590
 00:39:14,849 --> 00:39:16,279
-A queridinha do Capitólio?
+A queridinha do CapitÃ³lio?
 
 591
 00:39:19,270 --> 00:39:20,804
-Opôs-se a um Soldado da Paz.
+OpÃ´s-se a um Soldado da Paz.
 
 592
 00:39:20,805 --> 00:39:23,403
@@ -2622,13 +2621,13 @@ Nunca disse que era inteligente.
 
 593
 00:39:23,483 --> 00:39:26,651
-Já lhe deu umas quantas chicotadas,
+JÃ¡ lhe deu umas quantas chicotadas,
 certo?
 
 594
 00:39:26,652 --> 00:39:28,958
-Não é o suficiente.
-Ela é uma desordeira.
+NÃ£o Ã© o suficiente.
+Ela Ã© uma desordeira.
 
 595
 00:39:29,322 --> 00:39:30,822
@@ -2636,7 +2635,7 @@ Tenha calma.
 
 596
 00:39:30,823 --> 00:39:31,990
-Oiça.
+OiÃ§a.
 
 597
 00:39:31,991 --> 00:39:33,825
@@ -2645,11 +2644,11 @@ quer 3 Vencedores mortos?
 
 598
 00:39:33,826 --> 00:39:35,327
-Pois é o que vai acontecer.
+Pois Ã© o que vai acontecer.
 
 599
 00:39:35,328 --> 00:39:37,704
-Já é mau ter marcado
+JÃ¡ Ã© mau ter marcado
 a cara dela,
 
 600
@@ -2659,8 +2658,8 @@ do grande casamento.
 
 601
 00:39:39,332 --> 00:39:42,472
-Esqueça isso.
-Nós também esqueceremos.
+EsqueÃ§a isso.
+NÃ³s tambÃ©m esqueceremos.
 
 602
 00:39:52,136 --> 00:39:53,483
@@ -2668,37 +2667,37 @@ Pronto.
 
 603
 00:39:56,747 --> 00:39:58,177
-Está bem.
+EstÃ¡ bem.
 
 604
 00:39:59,875 --> 00:40:03,682
-Mas, para a próxima,
-será o esquadrão de tiro.
+Mas, para a prÃ³xima,
+serÃ¡ o esquadrÃ£o de tiro.
 
 605
 00:40:03,879 --> 00:40:05,755
-Óptima ideia.
+Ã“ptima ideia.
 
 606
 00:40:05,756 --> 00:40:07,811
-Não me importa quem ela é.
+NÃ£o me importa quem ela Ã©.
 
 607
 00:40:09,885 --> 00:40:12,024
-Esvaziem a praça!
+Esvaziem a praÃ§a!
 
 608
 00:40:13,430 --> 00:40:15,819
-Estão sob recolher obrigatório!
+EstÃ£o sob recolher obrigatÃ³rio!
 
 609
 00:40:17,184 --> 00:40:19,698
-Se houver alguém
-na rua à noite,
+Se houver alguÃ©m
+na rua Ã  noite,
 
 610
 00:40:20,437 --> 00:40:22,993
-será baleado.
+serÃ¡ baleado.
 
 611
 00:40:26,193 --> 00:40:28,207
@@ -2706,12 +2705,12 @@ Tirem-no daqui.
 
 612
 00:40:33,367 --> 00:40:35,973
-- É o Gale!
+- Ã‰ o Gale!
 - Coloca-o aqui.
 
 613
 00:40:38,705 --> 00:40:39,747
-Rápido.
+RÃ¡pido.
 
 614
 00:40:39,748 --> 00:40:42,513
@@ -2731,12 +2730,12 @@ Novo Chefe dos Soldados da Paz.
 
 618
 00:40:48,256 --> 00:40:49,924
-Não é muito amigável.
+NÃ£o Ã© muito amigÃ¡vel.
 
 619
 00:40:49,925 --> 00:40:51,676
-Não acertou nos olhos.
-Não precisa de pontos.
+NÃ£o acertou nos olhos.
+NÃ£o precisa de pontos.
 
 620
 00:40:51,677 --> 00:40:54,566
@@ -2745,16 +2744,16 @@ Não precisa de pontos.
 
 621
 00:40:57,724 --> 00:41:00,239
-- O que é isso? Está a magoá-lo.
-- É morphling.
+- O que Ã© isso? EstÃ¡ a magoÃ¡-lo.
+- Ã‰ morphling.
 
 622
 00:41:03,563 --> 00:41:04,910
-Está tudo bem.
+EstÃ¡ tudo bem.
 
 623
 00:41:16,118 --> 00:41:18,549
-Mãe, não.
+MÃ£e, nÃ£o.
 Deixa-me tratar disso.
 
 624
@@ -2767,33 +2766,33 @@ Segura-o, por favor.
 
 626
 00:41:30,786 --> 00:41:32,592
-Assim está melhor.
+Assim estÃ¡ melhor.
 
 627
 00:42:05,029 --> 00:42:06,779
-Olá, Catnip.
+OlÃ¡, Catnip.
 
 628
 00:42:06,780 --> 00:42:08,169
-Olá.
+OlÃ¡.
 
 629
 00:42:08,198 --> 00:42:10,533
-Pensava que já te tinhas
+Pensava que jÃ¡ te tinhas
 ido embora.
 
 630
 00:42:10,534 --> 00:42:12,632
-Não vou a lado nenhum.
+NÃ£o vou a lado nenhum.
 
 631
 00:42:13,370 --> 00:42:16,802
 Vou ficar aqui
-e causar confusão.
+e causar confusÃ£o.
 
 632
 00:42:19,168 --> 00:42:20,973
-Também eu.
+TambÃ©m eu.
 
 633
 00:42:49,659 --> 00:42:51,243
@@ -2805,20 +2804,20 @@ Posso ficar um pouco com ele.
 
 635
 00:42:56,208 --> 00:42:59,223
-Está bem.
+EstÃ¡ bem.
 Vou buscar mais neve.
 
 636
 00:43:27,781 --> 00:43:29,253
-Olá.
+OlÃ¡.
 
 637
 00:43:29,699 --> 00:43:31,380
-Como está o teu olho?
+Como estÃ¡ o teu olho?
 
 638
 00:43:31,451 --> 00:43:33,924
-Não é o olho que me preocupa.
+NÃ£o Ã© o olho que me preocupa.
 
 639
 00:43:35,288 --> 00:43:36,455
@@ -2826,16 +2825,16 @@ Como podemos viver assim?
 
 640
 00:43:36,456 --> 00:43:38,457
-Como é que alguém
+Como Ã© que alguÃ©m
 consegue viver assim?
 
 641
 00:43:38,458 --> 00:43:41,098
-Não é viver.
+NÃ£o Ã© viver.
 
 642
 00:43:42,879 --> 00:43:46,353
-Mas desde os últimos Jogos,
+Mas desde os Ãºltimos Jogos,
 algo mudou.
 
 643
@@ -2844,25 +2843,25 @@ Consigo ver.
 
 644
 00:43:49,427 --> 00:43:51,108
-Ver o quê?
+Ver o quÃª?
 
 645
 00:43:52,639 --> 00:43:54,027
-Esperança.
+EsperanÃ§a.
 
 646
 00:43:56,726 --> 00:44:00,284
-Tudo o que faço,
-repercute em ti e na mãe.
+Tudo o que faÃ§o,
+repercute em ti e na mÃ£e.
 
 647
 00:44:00,939 --> 00:44:03,078
-Não quero que te magoem.
+NÃ£o quero que te magoem.
 
 648
 00:44:03,233 --> 00:44:06,790
-Não tens que me proteger...
-Ou a Mãe.
+NÃ£o tens que me proteger...
+Ou a MÃ£e.
 
 649
 00:44:08,613 --> 00:44:10,252
@@ -2871,15 +2870,15 @@ Estamos contigo.
 650
 00:44:19,291 --> 00:44:22,723
 - Amo-te.
-- Também te amo.
+- TambÃ©m te amo.
 
 651
 00:44:23,837 --> 00:44:26,602
-A transmissão parou aqui.
+A transmissÃ£o parou aqui.
 
 652
 00:44:26,673 --> 00:44:29,229
-Antes da confusão começar.
+Antes da confusÃ£o comeÃ§ar.
 
 653
 00:44:29,843 --> 00:44:31,677
@@ -2887,27 +2886,27 @@ Quantas pessoas viram?
 
 654
 00:44:31,678 --> 00:44:33,762
-É difícil perceber,
+Ã‰ difÃ­cil perceber,
 houve um atraso de 5 segundos.
 
 655
 00:44:33,763 --> 00:44:39,281
-- Mas foi rápido.
-- Se não conseguires contê-la...
+- Mas foi rÃ¡pido.
+- Se nÃ£o conseguires contÃª-la...
 
 656
 00:44:39,936 --> 00:44:43,480
-- terei de eliminá-la.
+- terei de eliminÃ¡-la.
 - Percebo.
 
 657
 00:44:43,481 --> 00:44:45,370
-E não será a única.
+E nÃ£o serÃ¡ a Ãºnica.
 
 658
 00:44:48,695 --> 00:44:51,739
-Toda a sua espécie
-deverá ser eliminada.
+Toda a sua espÃ©cie
+deverÃ¡ ser eliminada.
 
 659
 00:44:51,740 --> 00:44:55,130
@@ -2917,7 +2916,7 @@ deverá ser eliminada.
 660
 00:44:55,368 --> 00:44:58,842
 Por causa dela,
-todos são uma ameaça.
+todos sÃ£o uma ameaÃ§a.
 
 661
 00:44:59,205 --> 00:45:01,165
@@ -2925,7 +2924,7 @@ Por causa dela,
 
 662
 00:45:01,166 --> 00:45:03,764
-pensam que são invencíveis.
+pensam que sÃ£o invencÃ­veis.
 
 663
 00:45:04,544 --> 00:45:07,100
@@ -2934,16 +2933,16 @@ que pensas estar a jogar,
 
 664
 00:45:07,672 --> 00:45:10,938
-há pessoas
-que não estão a jogá-lo.
+hÃ¡ pessoas
+que nÃ£o estÃ£o a jogÃ¡-lo.
 
 665
 00:45:12,177 --> 00:45:14,358
-Há uma maneira de os vencer.
+HÃ¡ uma maneira de os vencer.
 
 666
 00:45:16,890 --> 00:45:20,113
-É o que chamamos de "reviravolta".
+Ã‰ o que chamamos de "reviravolta".
 
 667
 00:45:27,525 --> 00:45:29,735
@@ -2951,35 +2950,35 @@ Senhoras e senhores,
 
 668
 00:45:29,736 --> 00:45:34,962
-esta é a Septuagésima Quinta edição,
+esta Ã© a SeptuagÃ©sima Quinta ediÃ§Ã£o,
 dos Jogos da Fome.
 
 669
 00:45:35,575 --> 00:45:38,911
-Está escrito nas regras
+EstÃ¡ escrito nas regras
 dos Jogos,
 
 670
 00:45:38,912 --> 00:45:43,512
 que a cada 25 anos,
-haverá um Quarteirão de Jogos,
+haverÃ¡ um QuarteirÃ£o de Jogos,
 
 671
 00:45:43,667 --> 00:45:47,336
-para que a nova geração,
+para que a nova geraÃ§Ã£o,
 
 672
 00:45:47,337 --> 00:45:50,060
-e em memória daqueles
+e em memÃ³ria daqueles
 que morreram
 
 673
 00:45:50,382 --> 00:45:53,384
-na Rebelião contra a Capitólio.
+na RebeliÃ£o contra a CapitÃ³lio.
 
 674
 00:45:53,385 --> 00:45:56,095
-Cada Quarteirão,
+Cada QuarteirÃ£o,
 
 675
 00:45:56,096 --> 00:45:59,598
@@ -2991,26 +2990,26 @@ E agora neste,
 
 677
 00:46:02,018 --> 00:46:05,993
-Septuagésimo Quinto aniversário,
-em que eliminámos a Rebelião,
+SeptuagÃ©simo Quinto aniversÃ¡rio,
+em que eliminÃ¡mos a RebeliÃ£o,
 
 678
 00:46:06,564 --> 00:46:09,746
-celebramos o Terceiro Quarteirão,
+celebramos o Terceiro QuarteirÃ£o,
 
 679
 00:46:11,903 --> 00:46:16,878
-como uma lembrança,
+como uma lembranÃ§a,
 que nem o mais forte,
 
 680
 00:46:17,450 --> 00:46:21,591
 consegue ultrapassar
-o poder do Capitólio.
+o poder do CapitÃ³lio.
 
 681
 00:46:22,122 --> 00:46:26,430
-Neste Terceiro Quarteirão de Jogos,
+Neste Terceiro QuarteirÃ£o de Jogos,
 
 682
 00:46:27,460 --> 00:46:30,726
@@ -3019,7 +3018,7 @@ masculinos e femininos,
 
 683
 00:46:30,880 --> 00:46:32,798
-serão escolhidos,
+serÃ£o escolhidos,
 
 684
 00:46:32,799 --> 00:46:37,441
@@ -3028,7 +3027,7 @@ de cada Distrito.
 
 685
 00:46:38,471 --> 00:46:40,360
-Não!
+NÃ£o!
 
 686
 00:46:40,557 --> 00:46:41,807
@@ -3036,7 +3035,7 @@ Como assim?
 
 687
 00:46:41,808 --> 00:46:45,073
-Os Vencedores deverão
+Os Vencedores deverÃ£o
 comparecer no Dia da Ceifa,
 
 688
@@ -3047,15 +3046,15 @@ comparecer no Dia da Ceifa,
 689
 00:46:47,647 --> 00:46:49,648
 seja qual for
-a sua condição de saúde,
+a sua condiÃ§Ã£o de saÃºde,
 
 690
 00:46:49,649 --> 00:46:51,204
-ou situação.
+ou situaÃ§Ã£o.
 
 691
 00:47:02,912 --> 00:47:04,217
-Não.
+NÃ£o.
 
 692
 00:47:19,429 --> 00:47:20,942
@@ -3063,7 +3062,7 @@ Peeta.
 
 693
 00:47:28,772 --> 00:47:31,119
-Aqui está ela.
+Aqui estÃ¡ ela.
 
 694
 00:47:31,149 --> 00:47:32,775
@@ -3089,12 +3088,12 @@ te posso ajudar.
 699
 00:47:45,872 --> 00:47:49,625
 Se eu disser que o Peeta
-esteve aqui há 45 minutos
+esteve aqui hÃ¡ 45 minutos
 
 700
 00:47:49,626 --> 00:47:52,544
 a implorar para te salvar,
-e só apareces agora.
+e sÃ³ apareces agora.
 
 701
 00:47:52,545 --> 00:47:54,046
@@ -3111,31 +3110,31 @@ Por favor, Haymitch.
 
 704
 00:47:59,552 --> 00:48:01,804
-Ninguém decente
+NinguÃ©m decente
 vence esses Jogos.
 
 705
 00:48:01,805 --> 00:48:04,486
-Ninguém nunca ganha os Jogos,
+NinguÃ©m nunca ganha os Jogos,
 ponto final.
 
 706
 00:48:06,226 --> 00:48:08,365
-Há sobreviventes.
+HÃ¡ sobreviventes.
 
 707
 00:48:09,229 --> 00:48:12,953
-- Não há Vencedores.
+- NÃ£o hÃ¡ Vencedores.
 - O Peeta tem de sobreviver.
 
 708
 00:48:14,421 --> 00:48:17,436
 Temos que fazer
-os impossíveis para salvá-lo.
+os impossÃ­veis para salvÃ¡-lo.
 
 709
 00:48:19,342 --> 00:48:21,231
-Está bem, se...
+EstÃ¡ bem, se...
 
 710
 00:48:22,929 --> 00:48:26,432
@@ -3153,26 +3152,26 @@ e o Peeta se voluntariar,
 
 713
 00:48:31,271 --> 00:48:33,243
-não posso fazer nada.
+nÃ£o posso fazer nada.
 
 714
 00:48:34,399 --> 00:48:38,332
-Podes ajudá-lo na arena.
+Podes ajudÃ¡-lo na arena.
 Como fizeste comigo.
 
 715
 00:48:39,362 --> 00:48:42,044
 Acho que estes Jogos
-serão diferentes.
+serÃ£o diferentes.
 
 716
 00:48:42,741 --> 00:48:45,589
-Não me importa,
+NÃ£o me importa,
 faz o que puderes.
 
 717
 00:48:46,385 --> 00:48:48,441
-O Peeta vive, não eu.
+O Peeta vive, nÃ£o eu.
 
 718
 00:48:49,972 --> 00:48:51,610
@@ -3184,7 +3183,7 @@ Pronto.
 
 720
 00:49:01,650 --> 00:49:04,582
-Devíamos ter fugido
+DevÃ­amos ter fugido
 quando disseste.
 
 721
@@ -3193,12 +3192,12 @@ Bem-vindos.
 
 722
 00:49:59,552 --> 00:50:04,277
-Para comemorar o Septuagésimo
-Quinto aniversário,
+Para comemorar o SeptuagÃ©simo
+Quinto aniversÃ¡rio,
 
 723
 00:50:04,390 --> 00:50:10,061
-e o Terceiro Quarteirão,
+e o Terceiro QuarteirÃ£o,
 dos Jogos da Fome.
 
 724
@@ -3241,11 +3240,11 @@ Voluntario-me como Tributo.
 
 733
 00:51:12,458 --> 00:51:13,583
-Não posso deixar que faças isso.
+NÃ£o posso deixar que faÃ§as isso.
 
 734
 00:51:13,584 --> 00:51:14,626
-Não me podes impedir.
+NÃ£o me podes impedir.
 
 735
 00:51:14,627 --> 00:51:16,891
@@ -3270,11 +3269,11 @@ e Peeta Mellark.
 
 740
 00:51:36,649 --> 00:51:39,622
-Só falta...
+SÃ³ falta...
 
 741
 00:51:53,749 --> 00:51:55,805
-Não, mas...
+NÃ£o, mas...
 
 742
 00:51:56,502 --> 00:51:57,794
@@ -3288,7 +3287,7 @@ Katniss!
 744
 00:51:59,505 --> 00:52:02,507
 - Nova ordem. Vais directa para o comboio.
-- Não, tenho que me despedir.
+- NÃ£o, tenho que me despedir.
 
 745
 00:52:02,508 --> 00:52:03,675
@@ -3296,7 +3295,7 @@ Katniss!
 
 746
 00:52:03,676 --> 00:52:05,064
-Não.
+NÃ£o.
 
 747
 00:52:06,595 --> 00:52:07,900
@@ -3308,12 +3307,12 @@ Muito bem.
 
 749
 00:52:23,696 --> 00:52:27,198
-Antes de começarmos,
+Antes de comeÃ§armos,
 pensei em algo.
 
 750
 00:52:27,199 --> 00:52:28,588
-Não me digas.
+NÃ£o me digas.
 
 751
 00:52:29,785 --> 00:52:33,009
@@ -3330,8 +3329,8 @@ Vou arranjar-vos algo dourado.
 
 754
 00:52:42,381 --> 00:52:45,688
-- Para quê?
-- Como um símbolo.
+- Para quÃª?
+- Como um sÃ­mbolo.
 
 755
 00:52:45,801 --> 00:52:47,940
@@ -3340,7 +3339,7 @@ que somos uma equipa.
 
 756
 00:52:48,220 --> 00:52:49,859
-E eles não podem simplesmente...
+E eles nÃ£o podem simplesmente...
 
 757
 00:52:51,056 --> 00:52:52,361
@@ -3352,12 +3351,12 @@ Muito bem. Agora...
 
 759
 00:53:04,820 --> 00:53:08,294
-Tudo será diferente
-porque é um Quarteirão.
+Tudo serÃ¡ diferente
+porque Ã© um QuarteirÃ£o.
 
 760
 00:53:08,532 --> 00:53:11,534
-O Capitólio não olhou a despesas.
+O CapitÃ³lio nÃ£o olhou a despesas.
 
 761
 00:53:11,535 --> 00:53:13,077
@@ -3373,12 +3372,12 @@ e, claro, uma arena muito especial.
 
 764
 00:53:17,833 --> 00:53:19,751
-Mas este ano irão enfrentar
+Mas este ano irÃ£o enfrentar
 outros Vencedores,
 
 765
 00:53:19,752 --> 00:53:21,057
-os favoritos do Capitólio.
+os favoritos do CapitÃ³lio.
 
 766
 00:53:21,086 --> 00:53:22,808
@@ -3388,50 +3387,50 @@ e habilidosos.
 767
 00:53:23,213 --> 00:53:27,188
 E conhecem-se todos.
-Vocês são os intrusos.
+VocÃªs sÃ£o os intrusos.
 
 768
 00:53:27,343 --> 00:53:31,192
-Esqueçam tudo o que acham
+EsqueÃ§am tudo o que acham
 que sabem sobre os Jogos.
 
 769
 00:53:31,221 --> 00:53:33,431
 O ano passado
-foi brincadeiras de criança.
+foi brincadeiras de crianÃ§a.
 
 770
 00:53:33,432 --> 00:53:37,352
-Este ano, irão lidar
+Este ano, irÃ£o lidar
 com assassinos experientes.
 
 771
 00:53:37,353 --> 00:53:40,076
 Muito bem.
-O que isso significa para nós?
+O que isso significa para nÃ³s?
 
 772
 00:53:40,230 --> 00:53:42,828
-Significa que têm
+Significa que tÃªm
 de arranjar aliados.
 
 773
 00:53:43,108 --> 00:53:47,028
 - Acho que...
-- Não és o problema.
+- NÃ£o Ã©s o problema.
 
 774
 00:53:47,029 --> 00:53:48,334
-Não.
+NÃ£o.
 
 775
 00:53:48,948 --> 00:53:51,449
-Estão a começar em desvantagem.
+EstÃ£o a comeÃ§ar em desvantagem.
 
 776
 00:53:51,450 --> 00:53:53,952
 A maioria deles
-são amigos há anos.
+sÃ£o amigos hÃ¡ anos.
 
 777
 00:53:53,953 --> 00:53:56,050
@@ -3441,12 +3440,12 @@ da lista da morte.
 778
 00:53:56,121 --> 00:53:59,082
 Faz como quiseres,
-mas eu conheço-os.
+mas eu conheÃ§o-os.
 
 779
 00:53:59,083 --> 00:54:03,557
 Se fores sozinha, a primeira
-coisa que irão fazer é caçar-te.
+coisa que irÃ£o fazer Ã© caÃ§ar-te.
 
 780
 00:54:03,712 --> 00:54:05,268
@@ -3454,16 +3453,16 @@ Aos dois.
 
 781
 00:54:05,547 --> 00:54:07,436
-Katniss, vá lá.
+Katniss, vÃ¡ lÃ¡.
 
 782
 00:54:11,929 --> 00:54:14,610
-Como poderão eles confiar
+Como poderÃ£o eles confiar
 uns nos outros?
 
 783
 00:54:14,640 --> 00:54:18,531
-Não se trata de confiança,
+NÃ£o se trata de confianÃ§a,
 mas sim em manter-nos vivos.
 
 784
@@ -3472,18 +3471,18 @@ O Cashmere e a Gloss.
 
 785
 00:54:20,938 --> 00:54:22,772
-Irmão e irmã.
+IrmÃ£o e irmÃ£.
 Distrito 1.
 
 786
 00:54:22,773 --> 00:54:25,483
 Ganharam dois Jogos seguidos,
-favoritos do Capitólio.
+favoritos do CapitÃ³lio.
 
 787
 00:54:25,484 --> 00:54:28,708
-Vários patrocinadores,
-serão letais.
+VÃ¡rios patrocinadores,
+serÃ£o letais.
 
 788
 00:54:29,446 --> 00:54:31,406
@@ -3495,7 +3494,7 @@ O Brutus e a Enobaria.
 
 790
 00:54:32,741 --> 00:54:33,825
-Que dentes são aqueles?
+Que dentes sÃ£o aqueles?
 
 791
 00:54:33,826 --> 00:54:37,286
@@ -3504,13 +3503,13 @@ para rasgar a garganta das pessoas.
 
 792
 00:54:37,287 --> 00:54:39,701
-- Ela está empenhada, isso é certo.
+- Ela estÃ¡ empenhada, isso Ã© certo.
 - O Wiress e a Beetee.
 
 793
 00:54:39,702 --> 00:54:42,299
-Não são lutadores.
-Mas são brilhantes.
+NÃ£o sÃ£o lutadores.
+Mas sÃ£o brilhantes.
 
 794
 00:54:42,300 --> 00:54:45,700
@@ -3519,7 +3518,7 @@ Venceram os Jogos ao electrocutar
 
 795
 00:54:45,701 --> 00:54:48,089
-6 Tributos de uma vez só.
+6 Tributos de uma vez sÃ³.
 
 796
 00:54:48,090 --> 00:54:50,758
@@ -3529,12 +3528,12 @@ Mestres da camuflagem.
 797
 00:54:50,759 --> 00:54:54,137
 Venceram os Jogos escondendo-se
-até que todos morressem.
+atÃ© que todos morressem.
 
 798
 00:54:54,138 --> 00:54:58,154
-Consumem remédios desde então.
-Que não minha opinião, não são uma ameaça.
+Consumem remÃ©dios desde entÃ£o.
+Que nÃ£o minha opiniÃ£o, nÃ£o sÃ£o uma ameaÃ§a.
 
 799
 00:54:59,435 --> 00:55:00,643
@@ -3548,7 +3547,7 @@ a ganhar os Jogos, com 14 anos.
 801
 00:55:03,647 --> 00:55:05,715
 - Extremamente humilde.
-- Estás a brincar?
+- EstÃ¡s a brincar?
 
 802
 00:55:05,716 --> 00:55:08,359
@@ -3557,25 +3556,25 @@ Gosta de se exibir.
 
 803
 00:55:08,360 --> 00:55:09,527
-Um pavãozinho.
+Um pavÃ£ozinho.
 
 804
 00:55:09,528 --> 00:55:12,655
-Mas é o queridinho
-do Capitólio, adoram-no.
+Mas Ã© o queridinho
+do CapitÃ³lio, adoram-no.
 
 805
 00:55:12,656 --> 00:55:13,948
-É charmoso, inteligente,
+Ã‰ charmoso, inteligente,
 
 806
 00:55:13,949 --> 00:55:17,577
 e muito habilidoso em combate,
-especialmente na água.
+especialmente na Ã¡gua.
 
 807
 00:55:17,578 --> 00:55:18,953
-Há alguma fraqueza?
+HÃ¡ alguma fraqueza?
 
 808
 00:55:18,954 --> 00:55:20,246
@@ -3592,31 +3591,31 @@ e criou-o, basicamente.
 
 811
 00:55:25,252 --> 00:55:28,880
-Se ele tentar protegê-la,
-irá expor-se.
+Se ele tentar protegÃª-la,
+irÃ¡ expor-se.
 
 812
 00:55:28,881 --> 00:55:30,840
 Ele deve saber que ela
-não se vai safar.
+nÃ£o se vai safar.
 
 813
 00:55:30,841 --> 00:55:33,134
 Aposto que quando o momento chegar,
-não irá protegê-la.
+nÃ£o irÃ¡ protegÃª-la.
 
 814
 00:55:33,135 --> 00:55:36,137
 Katniss, espero que quando
-ela morrer, que seja rápido.
+ela morrer, que seja rÃ¡pido.
 
 815
 00:55:36,138 --> 00:55:39,487
-É uma senhora maravilhosa.
+Ã‰ uma senhora maravilhosa.
 
 816
 00:56:04,917 --> 00:56:06,806
-Como chegámos aqui?
+Como chegÃ¡mos aqui?
 
 817
 00:56:07,044 --> 00:56:08,766
@@ -3624,16 +3623,16 @@ Katniss.
 
 818
 00:56:09,379 --> 00:56:10,726
-Olá, Finnick.
+OlÃ¡, Finnick.
 
 819
 00:56:11,090 --> 00:56:12,686
-Queres um cubo de açúcar?
+Queres um cubo de aÃ§Ãºcar?
 
 820
 00:56:14,218 --> 00:56:16,511
 Supostamente,
-são para os cavalos, mas...
+sÃ£o para os cavalos, mas...
 
 821
 00:56:16,512 --> 00:56:18,304
@@ -3641,17 +3640,17 @@ Quem quer saber deles?
 
 822
 00:56:18,305 --> 00:56:20,640
-Ainda têm anos para comer.
-Enquanto que nós os dois...
+Ainda tÃªm anos para comer.
+Enquanto que nÃ³s os dois...
 
 823
 00:56:20,641 --> 00:56:22,822
 Comemos algo doce
-que apareça à frente.
+que apareÃ§a Ã  frente.
 
 824
 00:56:24,061 --> 00:56:27,243
-Não, obrigada. Mas gostaria de levar
+NÃ£o, obrigada. Mas gostaria de levar
 emprestada a tua roupa um dia destes.
 
 825
@@ -3670,7 +3669,7 @@ aos vestidos de menina?
 
 828
 00:56:34,738 --> 00:56:37,115
-É uma pena esta coisa do Quarteirão.
+Ã‰ uma pena esta coisa do QuarteirÃ£o.
 
 829
 00:56:37,116 --> 00:56:38,366
@@ -3678,16 +3677,16 @@ Agora tu...
 
 830
 00:56:38,367 --> 00:56:40,827
-Estarias muito bem no Capitólio,
+Estarias muito bem no CapitÃ³lio,
 
 831
 00:56:40,828 --> 00:56:43,121
-terias jóias, dinheiro
+terias jÃ³ias, dinheiro
 e tudo o que quisesses.
 
 832
 00:56:43,122 --> 00:56:46,249
-Não gosto de jóias, e tenho
+NÃ£o gosto de jÃ³ias, e tenho
 mais dinheiro do que preciso, por isso...
 
 833
@@ -3697,8 +3696,8 @@ com toda a tua riqueza?
 
 834
 00:56:48,127 --> 00:56:50,920
-Não lido com uma coisa
-tão comum como o dinheiro há anos.
+NÃ£o lido com uma coisa
+tÃ£o comum como o dinheiro hÃ¡ anos.
 
 835
 00:56:50,921 --> 00:56:53,936
@@ -3730,7 +3729,7 @@ mesmo antes de mim.
 841
 00:57:11,608 --> 00:57:13,497
 Infelizmente,
-acho que é verdade.
+acho que Ã© verdade.
 
 842
 00:57:15,946 --> 00:57:18,627
@@ -3739,7 +3738,7 @@ cancelar o casamento.
 
 843
 00:57:19,116 --> 00:57:22,631
-Sei que está
+Sei que estÃ¡
 a ser devastador para ti.
 
 844
@@ -3761,29 +3760,29 @@ Saber os meus segredos.
 
 848
 00:57:36,300 --> 00:57:37,967
-Vai ter que se pôr na fila.
+Vai ter que se pÃ´r na fila.
 
 849
 00:57:37,968 --> 00:57:40,511
-Tributos, às posições.
+Tributos, Ã s posiÃ§Ãµes.
 
 850
 00:57:40,512 --> 00:57:42,471
-Desta vez não é preciso
+Desta vez nÃ£o Ã© preciso
 sorrir ou acenar.
 
 851
 00:57:42,472 --> 00:57:43,806
-Quero que olhem para o público,
+Quero que olhem para o pÃºblico,
 
 852
 00:57:43,807 --> 00:57:46,405
 como que se todo o evento,
-não fosse digno da vossa presença.
+nÃ£o fosse digno da vossa presenÃ§a.
 
 853
 00:57:47,436 --> 00:57:49,116
-Vai ser fácil.
+Vai ser fÃ¡cil.
 
 854
 00:57:49,938 --> 00:57:51,702
@@ -3796,7 +3795,7 @@ Boa sorte.
 
 856
 00:58:16,882 --> 00:58:18,049
-Aí vêm eles.
+AÃ­ vÃªm eles.
 
 857
 00:58:18,050 --> 00:58:19,926
@@ -3810,11 +3809,11 @@ os nossos favoritos.
 
 859
 00:59:02,469 --> 00:59:03,816
-Aí está!
+AÃ­ estÃ¡!
 
 860
 00:59:04,805 --> 00:59:06,443
-Estão em chamas!
+EstÃ£o em chamas!
 
 861
 00:59:07,015 --> 00:59:12,283
@@ -3822,7 +3821,7 @@ Katniss! Katniss! Katniss!
 
 862
 00:59:35,002 --> 00:59:37,545
-Óptima maneira de fazer amigos.
+Ã“ptima maneira de fazer amigos.
 
 863
 00:59:37,546 --> 00:59:39,088
@@ -3840,7 +3839,7 @@ do Distrito 11.
 
 866
 00:59:48,557 --> 00:59:49,849
-Ele é muito amigável.
+Ele Ã© muito amigÃ¡vel.
 
 867
 00:59:49,850 --> 00:59:53,978
@@ -3849,7 +3848,7 @@ Ele acaba-te com a pinga.
 
 868
 00:59:53,979 --> 00:59:55,618
-Até breve.
+AtÃ© breve.
 
 869
 00:59:55,689 --> 00:59:57,356
@@ -3862,12 +3861,12 @@ os outros Tributos.
 
 871
 00:59:59,151 --> 01:00:01,582
-Estes Tributos são loucos.
+Estes Tributos sÃ£o loucos.
 
 872
 01:00:01,611 --> 01:00:03,959
 Nem todos.
-Ele é boa pessoa.
+Ele Ã© boa pessoa.
 
 873
 01:00:04,823 --> 01:00:06,295
@@ -3875,17 +3874,17 @@ Continuem.
 
 874
 01:00:12,539 --> 01:00:15,499
-- Estão com um aspecto fantástico.
+- EstÃ£o com um aspecto fantÃ¡stico.
 - Obrigada.
 
 875
 01:00:15,500 --> 01:00:17,668
-A minha estilista é uma idiota.
+A minha estilista Ã© uma idiota.
 
 876
 01:00:17,669 --> 01:00:21,602
 Distrito 7.
-Madeira, árvores.
+Madeira, Ã¡rvores.
 
 877
 01:00:21,757 --> 01:00:25,314
@@ -3899,12 +3898,12 @@ querem dormir contigo?
 
 879
 01:00:29,973 --> 01:00:32,767
-- Não acho que todos...
-- Não estava a falar contigo.
+- NÃ£o acho que todos...
+- NÃ£o estava a falar contigo.
 
 880
 01:00:32,768 --> 01:00:33,851
-Está bem.
+EstÃ¡ bem.
 
 881
 01:00:33,852 --> 01:00:35,157
@@ -3921,7 +3920,7 @@ um dia destes.
 
 884
 01:01:05,717 --> 01:01:07,272
-Eu é que agradeço.
+Eu Ã© que agradeÃ§o.
 
 885
 01:01:08,345 --> 01:01:11,235
@@ -3935,8 +3934,8 @@ temos que fazer aliados.
 
 887
 01:01:22,067 --> 01:01:25,040
-Até agora, as opções
-não me impressionaram.
+AtÃ© agora, as opÃ§Ãµes
+nÃ£o me impressionaram.
 
 888
 01:01:26,655 --> 01:01:29,073
@@ -3945,11 +3944,11 @@ possamos confiar primeiro.
 
 889
 01:01:29,074 --> 01:01:31,755
-E depois logo se vê.
+E depois logo se vÃª.
 
 890
 01:02:12,451 --> 01:02:14,743
-A fricção gera calor.
+A fricÃ§Ã£o gera calor.
 
 891
 01:02:14,744 --> 01:02:17,705
@@ -3958,16 +3957,16 @@ Em teoria.
 
 892
 01:02:17,706 --> 01:02:19,928
-Devias mover as mãos
+Devias mover as mÃ£os
 para baixo.
 
 893
 01:02:21,585 --> 01:02:23,432
-E mais rápido.
+E mais rÃ¡pido.
 
 894
 01:02:34,473 --> 01:02:37,070
-- Um bocadinho de força bruta.
+- Um bocadinho de forÃ§a bruta.
 - Ajuda sempre.
 
 895
@@ -3984,11 +3983,11 @@ O Plutarch?
 
 898
 01:02:45,108 --> 01:02:47,206
-Não, ao lado dele.
+NÃ£o, ao lado dele.
 
 899
 01:02:48,278 --> 01:02:49,403
-Um campo de força.
+Um campo de forÃ§a.
 
 900
 01:02:49,404 --> 01:02:50,654
@@ -4004,7 +4003,7 @@ Na parte superior do lado esquerdo.
 
 903
 01:02:56,953 --> 01:02:58,258
-Vê.
+VÃª.
 
 904
 01:02:58,914 --> 01:03:00,260
@@ -4012,7 +4011,7 @@ Ali.
 
 905
 01:03:01,082 --> 01:03:02,429
-Estás a ver?
+EstÃ¡s a ver?
 
 906
 01:03:04,002 --> 01:03:05,419
@@ -4024,12 +4023,12 @@ Para separar-nos deles.
 
 908
 01:03:07,923 --> 01:03:10,966
-A culpa provavelmente é minha.
+A culpa provavelmente Ã© minha.
 Por causa da flecha do ano passado.
 
 909
 01:03:10,967 --> 01:03:12,510
-Electromagnética.
+ElectromagnÃ©tica.
 
 910
 01:03:12,511 --> 01:03:13,816
@@ -4037,11 +4036,11 @@ Como sabes?
 
 911
 01:03:15,180 --> 01:03:17,569
-É assim tão óbvio?
+Ã‰ assim tÃ£o Ã³bvio?
 
 912
 01:03:19,142 --> 01:03:20,989
-"É assim tão óbvio"
+"Ã‰ assim tÃ£o Ã³bvio"
 
 913
 01:03:22,479 --> 01:03:23,771
@@ -4049,16 +4048,16 @@ Mas valia colocarem uma tableta.
 
 914
 01:03:23,772 --> 01:03:25,118
-Olha à tua volta.
+Olha Ã  tua volta.
 
 915
 01:03:25,190 --> 01:03:28,831
 Os hologramas e as luzes
-que por vezes piscam. Porquê?
+que por vezes piscam. PorquÃª?
 
 916
 01:03:29,110 --> 01:03:31,792
-Porque o campo de força
+Porque o campo de forÃ§a
 consome muita energia.
 
 917
@@ -4068,12 +4067,12 @@ no sistema.
 
 918
 01:03:46,545 --> 01:03:48,016
-É lindo.
+Ã‰ lindo.
 
 919
 01:03:48,672 --> 01:03:51,144
 Vi a voluntariar-se
-por aquela miúda.
+por aquela miÃºda.
 
 920
 01:03:51,967 --> 01:03:53,772
@@ -4081,7 +4080,7 @@ Foi muito corajosa.
 
 921
 01:04:02,185 --> 01:04:03,782
-A Prim é minha irmã.
+A Prim Ã© minha irmÃ£.
 
 922
 01:04:06,481 --> 01:04:08,203
@@ -4090,7 +4089,7 @@ Se...
 923
 01:04:08,567 --> 01:04:11,707
 ensinar-me a fazer iscos,
-ensino-a a caçar.
+ensino-a a caÃ§ar.
 
 924
 01:04:14,197 --> 01:04:15,669
@@ -4102,12 +4101,12 @@ Quer tentar comigo?
 
 926
 01:04:21,371 --> 01:04:24,386
-Está bem,
+EstÃ¡ bem,
 eu vou primeiro.
 
 927
 01:05:28,480 --> 01:05:29,785
-Boas notícias.
+Boas notÃ­cias.
 
 928
 01:05:30,649 --> 01:05:33,984
@@ -4143,17 +4142,17 @@ A Mags.
 
 935
 01:05:47,165 --> 01:05:48,720
-Está bem, então ninguém.
+EstÃ¡ bem, entÃ£o ninguÃ©m.
 
 936
 01:05:50,460 --> 01:05:53,141
 Vou dizer-lhes que
-ainda estás a decidir.
+ainda estÃ¡s a decidir.
 
 937
 01:06:09,896 --> 01:06:15,188
 Distrito 3. Beetee Latier.
-Apresentação individual.
+ApresentaÃ§Ã£o individual.
 
 938
 01:06:26,663 --> 01:06:29,511
@@ -4167,7 +4166,7 @@ Katniss Everdeen.
 
 940
 01:06:38,800 --> 01:06:41,648
-Apresentação individual.
+ApresentaÃ§Ã£o individual.
 
 941
 01:07:16,337 --> 01:07:17,851
@@ -4193,7 +4192,7 @@ aqui esta noite.
 
 946
 01:08:30,745 --> 01:08:35,595
-Na véspera dos Septuagésimo
+Na vÃ©spera dos SeptuagÃ©simo
 Quinto, Jogos da Fome!
 
 947
@@ -4203,7 +4202,7 @@ e nunca mais veremos de novo.
 
 948
 01:08:46,511 --> 01:08:49,263
-Porque hoje à noite,
+Porque hoje Ã  noite,
 neste palco,
 
 949
@@ -4213,12 +4212,12 @@ de Panem,
 
 950
 01:08:53,142 --> 01:08:56,854
-vão disputar
+vÃ£o disputar
 a derradeira coroa.
 
 951
 01:08:56,855 --> 01:08:59,481
-Hoje será a sua última oportunidade
+Hoje serÃ¡ a sua Ãºltima oportunidade
 
 952
 01:08:59,482 --> 01:09:01,413
@@ -4226,7 +4225,7 @@ de expressarem os seus pensamentos.
 
 953
 01:09:01,776 --> 01:09:05,571
-A nossa última oportunidade
+A nossa Ãºltima oportunidade
 de expressar o nosso amor.
 
 954
@@ -4248,7 +4247,7 @@ Uma salva de palmas.
 
 958
 01:09:23,298 --> 01:09:25,729
-Isto é tão emocionante!
+Isto Ã© tÃ£o emocionante!
 
 959
 01:09:27,969 --> 01:09:29,524
@@ -4257,56 +4256,56 @@ Um vestido de casamento?
 960
 01:09:30,388 --> 01:09:33,515
 O Presidente Snow insistiu,
-mas fiz algumas alterações.
+mas fiz algumas alteraÃ§Ãµes.
 
 961
 01:09:33,516 --> 01:09:37,185
-Vocês os dois fizeram com que os Jogos,
-fizessem parte da nossa família.
+VocÃªs os dois fizeram com que os Jogos,
+fizessem parte da nossa famÃ­lia.
 
 962
 01:09:37,186 --> 01:09:40,147
-Tornaram-se irmã e irmão de todos.
+Tornaram-se irmÃ£ e irmÃ£o de todos.
 
 963
 01:09:40,148 --> 01:09:43,288
-Não sei como nos vamos
-despedir de vocês.
+NÃ£o sei como nos vamos
+despedir de vocÃªs.
 
 964
 01:09:44,027 --> 01:09:45,916
-Não foi escolha nossa.
+NÃ£o foi escolha nossa.
 
 965
 01:09:46,863 --> 01:09:49,002
-São a nossa família.
+SÃ£o a nossa famÃ­lia.
 
 966
 01:09:49,032 --> 01:09:51,755
-E não sei como alguém
+E nÃ£o sei como alguÃ©m
 poderia amar-nos mais.
 
 967
 01:09:52,160 --> 01:09:55,217
-Tão doce.
+TÃ£o doce.
 
 968
 01:09:55,330 --> 01:09:56,622
-Estás bem, querida?
+EstÃ¡s bem, querida?
 
 969
 01:09:56,623 --> 01:09:58,206
 - Desculpe.
-- Não faz mal.
+- NÃ£o faz mal.
 
 970
 01:09:58,207 --> 01:09:59,750
-Não consigo parar de chorar.
+NÃ£o consigo parar de chorar.
 
 971
 01:09:59,751 --> 01:10:02,515
 Meu Deus.
-Alguém acredita nisto?
+AlguÃ©m acredita nisto?
 
 972
 01:10:02,712 --> 01:10:04,893
@@ -4314,11 +4313,11 @@ Parece que todos.
 
 973
 01:10:07,342 --> 01:10:09,551
-Ela é muito boa.
+Ela Ã© muito boa.
 
 974
 01:10:09,552 --> 01:10:11,553
-Os Vencedores estão chateados,
+Os Vencedores estÃ£o chateados,
 Katniss.
 
 975
@@ -4328,7 +4327,7 @@ para tentar parar os Jogos.
 
 976
 01:10:14,223 --> 01:10:16,780
-Sugiro que faças o mesmo.
+Sugiro que faÃ§as o mesmo.
 
 977
 01:10:17,435 --> 01:10:18,740
@@ -4336,21 +4335,21 @@ Beetee...
 
 978
 01:10:19,395 --> 01:10:22,981
-Contribuíste tanto
+ContribuÃ­ste tanto
 para Panem ao longo dos anos,
 
 979
 01:10:22,982 --> 01:10:25,984
-que não sei de quem
+que nÃ£o sei de quem
 sentiremos mais falta:
 
 980
 01:10:25,985 --> 01:10:27,999
-se de ti ou do teu cérebro.
+se de ti ou do teu cÃ©rebro.
 
 981
 01:10:30,198 --> 01:10:32,240
-Se o Quarteirão,
+Se o QuarteirÃ£o,
 foi feito pelos homens,
 
 982
@@ -4371,8 +4370,8 @@ Soube que tens uma mensagem,
 
 986
 01:10:44,379 --> 01:10:48,144
-para alguém.
-Alguém especial.
+para alguÃ©m.
+AlguÃ©m especial.
 
 987
 01:10:50,051 --> 01:10:51,564
@@ -4384,7 +4383,7 @@ Podemos ouvi-la?
 
 989
 01:10:54,263 --> 01:10:58,571
-"tens o meu coração,
+"tens o meu coraÃ§Ã£o,
 para todo o sempre.
 
 990
@@ -4397,27 +4396,27 @@ para todo o sempre.
 
 992
 01:11:05,316 --> 01:11:07,747
-"o meu último pensamento,
-serão os teus lábios."
+"o meu Ãºltimo pensamento,
+serÃ£o os teus lÃ¡bios."
 
 993
 01:11:09,278 --> 01:11:12,252
-Já vimos muitos
-lágrimas aqui hoje.
+JÃ¡ vimos muitos
+lÃ¡grimas aqui hoje.
 
 994
 01:11:12,657 --> 01:11:14,491
-Mas não vejo lágrimas
+Mas nÃ£o vejo lÃ¡grimas
 nos olhos da Johanna.
 
 995
 01:11:14,492 --> 01:11:16,243
 Johanna,
-estás chateada?
+estÃ¡s chateada?
 
 996
 01:11:16,244 --> 01:11:17,661
-Conta-nos o porquê.
+Conta-nos o porquÃª.
 
 997
 01:11:17,662 --> 01:11:19,997
@@ -4425,7 +4424,7 @@ Sim, estou chateada.
 
 998
 01:11:19,998 --> 01:11:22,082
-Estão a lixar-me.
+EstÃ£o a lixar-me.
 
 999
 01:11:22,083 --> 01:11:24,334
@@ -4461,11 +4460,11 @@ Pronto.
 
 1006
 01:11:38,850 --> 01:11:40,196
-É a opinião de uma mulher.
+Ã‰ a opiniÃ£o de uma mulher.
 
 1007
 01:11:41,185 --> 01:11:42,519
-Quem é o próximo?
+Quem Ã© o prÃ³ximo?
 
 1008
 01:11:42,520 --> 01:11:43,854
@@ -4473,11 +4472,11 @@ Vira-te.
 
 1009
 01:11:43,855 --> 01:11:47,412
-Sei que é complicado para todos.
+Sei que Ã© complicado para todos.
 
 1010
 01:11:48,359 --> 01:11:49,914
-Acho que está terminado.
+Acho que estÃ¡ terminado.
 
 1011
 01:11:50,111 --> 01:11:51,750
@@ -4506,7 +4505,7 @@ Obrigada.
 1017
 01:12:11,215 --> 01:12:16,316
 Vamos mostrar-lhes
-o que é a verdadeira beleza.
+o que Ã© a verdadeira beleza.
 
 1018
 01:12:16,387 --> 01:12:18,305
@@ -4515,21 +4514,21 @@ Tem que subir um bocado.
 1019
 01:12:18,306 --> 01:12:20,849
 Linda, linda.
-Vão todos adorar-te.
+VÃ£o todos adorar-te.
 
 1020
 01:12:20,850 --> 01:12:23,560
-O público está cheio
+O pÃºblico estÃ¡ cheio
 de patrocinadores.
 
 1021
 01:12:23,561 --> 01:12:28,482
-Sê tu mesma.
-Mas numa versão mais feliz.
+SÃª tu mesma.
+Mas numa versÃ£o mais feliz.
 
 1022
 01:12:28,483 --> 01:12:31,068
-A sério? Um vestido de casamento?
+A sÃ©rio? Um vestido de casamento?
 
 1023
 01:12:31,069 --> 01:12:32,957
@@ -4543,7 +4542,7 @@ recebam com entusiasmo...
 1025
 01:12:37,825 --> 01:12:39,409
 - Conhecem-na por:
-- Fá-lo pagar.
+- FÃ¡-lo pagar.
 
 1026
 01:12:39,410 --> 01:12:40,702
@@ -4551,7 +4550,7 @@ Rapariga em Chamas!
 
 1027
 01:12:40,703 --> 01:12:43,580
-A vencedora dos últimos Jogos da Fome,
+A vencedora dos Ãºltimos Jogos da Fome,
 
 1028
 01:12:43,581 --> 01:12:46,304
@@ -4563,8 +4562,8 @@ Katniss Everdeen,
 
 1030
 01:13:01,599 --> 01:13:05,156
-Estás fabulosa!
-Não está?
+EstÃ¡s fabulosa!
+NÃ£o estÃ¡?
 
 1031
 01:13:09,607 --> 01:13:11,413
@@ -4576,50 +4575,50 @@ Katniss,
 
 1033
 01:13:15,238 --> 01:13:23,007
-a noite de hoje é, muito importante,
+a noite de hoje Ã©, muito importante,
 e muito emotiva.
 
 1034
 01:13:23,204 --> 01:13:26,177
-Para todos nós.
-Não achas?
+Para todos nÃ³s.
+NÃ£o achas?
 
 1035
 01:13:26,290 --> 01:13:28,542
-Não comece a chorar, Caesar.
+NÃ£o comece a chorar, Caesar.
 
 1036
 01:13:28,543 --> 01:13:30,293
-Não prometo nada!
-Já me conheces!
+NÃ£o prometo nada!
+JÃ¡ me conheces!
 
 1037
 01:13:30,294 --> 01:13:32,921
 Mesmo que chorasse,
-não acreditaria em si.
+nÃ£o acreditaria em si.
 
 1038
 01:13:32,922 --> 01:13:35,603
 Adoro-a! A Rapariga em Chamas
-é tão matreira!
+Ã© tÃ£o matreira!
 
 1039
 01:13:37,426 --> 01:13:41,401
-Agora mais a sério, Katniss.
+Agora mais a sÃ©rio, Katniss.
 
 1040
 01:13:43,266 --> 01:13:47,310
 Creio que cada um dos presentes
-estará um pouco decepcionado,
+estarÃ¡ um pouco decepcionado,
 
 1041
 01:13:47,311 --> 01:13:50,952
 porque um certo casamento
-não se irá realizar.
+nÃ£o se irÃ¡ realizar.
 
 1042
 01:13:52,400 --> 01:13:53,788
-Não estamos?
+NÃ£o estamos?
 
 1043
 01:13:54,944 --> 01:14:03,089
@@ -4629,7 +4628,7 @@ mas acredito que esse seria
 1044
 01:14:03,161 --> 01:14:05,091
 o vestido que irias usar no grande dia,
-sim ou não?
+sim ou nÃ£o?
 
 1045
 01:14:05,621 --> 01:14:09,262
@@ -4638,12 +4637,12 @@ que as pessoas o quisessem ver.
 
 1046
 01:14:09,333 --> 01:14:12,627
-O Presidente Snow, para não variar,
+O Presidente Snow, para nÃ£o variar,
 estava certo.
 
 1047
 01:14:12,628 --> 01:14:14,588
-Não estava, pessoal?
+NÃ£o estava, pessoal?
 
 1048
 01:14:14,589 --> 01:14:16,506
@@ -4651,15 +4650,15 @@ Adorei!
 
 1049
 01:14:16,507 --> 01:14:17,632
-Não adoraram?
+NÃ£o adoraram?
 
 1050
 01:14:17,633 --> 01:14:19,342
-É incrível. É lindo.
+Ã‰ incrÃ­vel. Ã‰ lindo.
 
 1051
 01:14:19,343 --> 01:14:22,817
-Dás uma voltinha?
+DÃ¡s uma voltinha?
 Por favor.
 
 1052
@@ -4672,20 +4671,20 @@ Meu Deus!
 
 1054
 01:14:48,706 --> 01:14:49,873
-É um pássaro!
+Ã‰ um pÃ¡ssaro!
 
 1055
 01:14:49,874 --> 01:14:54,211
-Parece um pássaro.
-Têm penas!
+Parece um pÃ¡ssaro.
+TÃªm penas!
 
 1056
 01:14:54,212 --> 01:14:55,683
-É um...
+Ã‰ um...
 
 1057
 01:14:55,713 --> 01:14:57,018
-É um Mimo-gaio.
+Ã‰ um Mimo-gaio.
 
 1058
 01:14:57,882 --> 01:15:03,220
@@ -4698,7 +4697,7 @@ Cinna!
 
 1060
 01:15:05,306 --> 01:15:06,694
-Uma vénia!
+Uma vÃ©nia!
 
 1061
 01:15:14,732 --> 01:15:16,037
@@ -4706,13 +4705,13 @@ Mas, Peeta...
 
 1062
 01:15:17,401 --> 01:15:21,376
-A cerimónia, o casamento,
-não vai acontecer?
+A cerimÃ³nia, o casamento,
+nÃ£o vai acontecer?
 
 1063
 01:15:22,406 --> 01:15:23,740
 Para ser sincero,
-já aconteceu.
+jÃ¡ aconteceu.
 
 1064
 01:15:23,741 --> 01:15:25,713
@@ -4741,11 +4740,11 @@ tivemos muita sorte.
 
 1070
 01:15:37,380 --> 01:15:39,352
-Não me arrependo de nada.
+NÃ£o me arrependo de nada.
 
 1071
 01:15:41,175 --> 01:15:43,565
-Se não fosse...
+Se nÃ£o fosse...
 
 1072
 01:15:45,513 --> 01:15:46,859
@@ -4753,21 +4752,21 @@ Se...
 
 1073
 01:15:48,891 --> 01:15:51,322
-Se não fosse o quê?
+Se nÃ£o fosse o quÃª?
 
 1074
 01:15:52,770 --> 01:15:54,576
-Se não fosse o bebé.
+Se nÃ£o fosse o bebÃ©.
 
 1075
 01:15:56,190 --> 01:15:59,705
-Muito bem. Isto é uma novidade.
+Muito bem. Isto Ã© uma novidade.
 Vamos tentar descobrir mais.
 
 1076
 01:16:01,612 --> 01:16:04,072
 Tenham calma,
-isto é novidade para todos.
+isto Ã© novidade para todos.
 
 1077
 01:16:04,073 --> 01:16:05,378
@@ -4788,12 +4787,12 @@ Vamos acalmar.
 
 1081
 01:16:13,791 --> 01:16:17,098
-É uma grande noite.
+Ã‰ uma grande noite.
 Uma grande noite.
 
 1082
 01:16:21,549 --> 01:16:23,938
-Isto é uma novidade para todos nós.
+Isto Ã© uma novidade para todos nÃ³s.
 
 1083
 01:16:25,303 --> 01:16:27,929
@@ -4802,7 +4801,7 @@ Muito bem. Muito bem.
 1084
 01:16:27,930 --> 01:16:31,195
 Assim que soubermos mais detalhes,
-saberão.
+saberÃ£o.
 
 1085
 01:16:35,104 --> 01:16:36,868
@@ -4815,22 +4814,22 @@ Cancelem os Jogos!
 1087
 01:16:50,286 --> 01:16:52,967
 Duvido que cancelem.
-Não podem.
+NÃ£o podem.
 
 1088
 01:16:56,917 --> 01:16:59,419
-A ideia do bebé
-foi uma ideia de génio.
+A ideia do bebÃ©
+foi uma ideia de gÃ©nio.
 
 1089
 01:16:59,420 --> 01:17:02,644
 Mas infelizmente,
-os Jogos vão acontecer.
+os Jogos vÃ£o acontecer.
 
 1090
 01:17:02,798 --> 01:17:04,812
 Assim sendo,
-isto é um adeus.
+isto Ã© um adeus.
 
 1091
 01:17:06,969 --> 01:17:09,275
@@ -4838,15 +4837,15 @@ Presentes para os rapazes.
 
 1092
 01:17:09,847 --> 01:17:11,152
-O que é isto?
+O que Ã© isto?
 
 1093
 01:17:12,850 --> 01:17:14,976
-O teu símbolo. Não te lembras?
+O teu sÃ­mbolo. NÃ£o te lembras?
 
 1094
 01:17:14,977 --> 01:17:17,283
-O meu é o cabelo,
+O meu Ã© o cabelo,
 o broche para a Katniss.
 
 1095
@@ -4856,7 +4855,7 @@ A bracelete de ouro para ti.
 1096
 01:17:19,273 --> 01:17:22,789
 E para o Peeta,
-o medalhão que tínhamos falado.
+o medalhÃ£o que tÃ­nhamos falado.
 
 1097
 01:17:24,445 --> 01:17:25,958
@@ -4865,7 +4864,7 @@ Obrigado, Effie.
 1098
 01:17:27,156 --> 01:17:30,171
 Somos uma equipa,
-não somos?
+nÃ£o somos?
 
 1099
 01:17:32,495 --> 01:17:36,094
@@ -4878,11 +4877,11 @@ Muito orgulhosa!
 
 1101
 01:17:41,462 --> 01:17:42,934
-Tão...
+TÃ£o...
 
 1102
 01:17:46,884 --> 01:17:51,693
-Vocês não mereciam isto.
+VocÃªs nÃ£o mereciam isto.
 
 1103
 01:17:52,640 --> 01:17:57,281
@@ -4896,11 +4895,11 @@ Por tudo.
 
 1105
 01:18:09,532 --> 01:18:11,504
-Algum conselho de última hora?
+Algum conselho de Ãºltima hora?
 
 1106
 01:18:13,744 --> 01:18:15,299
-Não morras.
+NÃ£o morras.
 
 1107
 01:18:17,081 --> 01:18:18,845
@@ -4908,18 +4907,18 @@ Haymitch, espera.
 
 1108
 01:18:21,085 --> 01:18:23,558
-Não te esqueças
-do que combinámos.
+NÃ£o te esqueÃ§as
+do que combinÃ¡mos.
 
 1109
 01:18:25,005 --> 01:18:27,937
 Faz o que for preciso
-para mantê-lo vivo.
+para mantÃª-lo vivo.
 
 1110
 01:18:28,592 --> 01:18:31,357
 - Promete-me.
-- Está bem.
+- EstÃ¡ bem.
 
 1111
 01:18:32,930 --> 01:18:35,695
@@ -4927,24 +4926,24 @@ Katniss, quando estiveres na arena,
 
 1112
 01:18:35,891 --> 01:18:38,406
-lembra-te quem é o inimigo.
+lembra-te quem Ã© o inimigo.
 
 1113
 01:18:48,362 --> 01:18:50,877
-Não quero estar
-com mais ninguém.
+NÃ£o quero estar
+com mais ninguÃ©m.
 
 1114
 01:18:51,782 --> 01:18:53,254
-Só contigo.
+SÃ³ contigo.
 
 1115
 01:18:59,457 --> 01:19:01,262
-Se é o que queres.
+Se Ã© o que queres.
 
 1116
 01:19:02,585 --> 01:19:04,348
-É o que quero.
+Ã‰ o que quero.
 
 1117
 01:19:10,301 --> 01:19:11,939
@@ -4957,7 +4956,7 @@ O teu localizador.
 1119
 01:20:06,941 --> 01:20:10,373
 Repara,
-estão todos de mãos dadas.
+estÃ£o todos de mÃ£os dadas.
 
 1120
 01:20:10,444 --> 01:20:12,458
@@ -4969,17 +4968,17 @@ Seja paciente.
 
 1122
 01:20:15,950 --> 01:20:17,116
-Podem estar de mãos dadas agora,
+Podem estar de mÃ£os dadas agora,
 
 1123
 01:20:17,117 --> 01:20:20,091
-mas assim que começar,
+mas assim que comeÃ§ar,
 vai ser um banho de sangue.
 
 1124
 01:20:22,164 --> 01:20:24,916
-E toda a ideia de uma Revolução
-não passará disso, de uma ideia.
+E toda a ideia de uma RevoluÃ§Ã£o
+nÃ£o passarÃ¡ disso, de uma ideia.
 
 1125
 01:20:24,917 --> 01:20:26,931
@@ -4996,22 +4995,22 @@ quantos mais amigos ela matar,
 
 1128
 01:20:35,636 --> 01:20:37,233
-mais as pessoas ficarão
+mais as pessoas ficarÃ£o
 a conhecer o seu outro lado.
 
 1129
 01:20:37,263 --> 01:20:40,223
 Desde que termine
-com uma fotografia dela no céu,
+com uma fotografia dela no cÃ©u,
 
 1130
 01:20:40,224 --> 01:20:41,641
 a acompanhar
-com um som de um canhão.
+com um som de um canhÃ£o.
 
 1131
 01:20:41,642 --> 01:20:44,407
-- E assim acabará.
+- E assim acabarÃ¡.
 - Esperemos bem que sim.
 
 1132
@@ -5021,26 +5020,26 @@ vamos mostrar o seu lado negro.
 
 1133
 01:20:49,817 --> 01:20:51,163
-Com licença.
+Com licenÃ§a.
 
 1134
 01:21:02,955 --> 01:21:04,343
-Vamos começar.
+Vamos comeÃ§ar.
 
 1135
 01:21:09,962 --> 01:21:12,505
-O fato é leve,
-mas não é térmico.
+O fato Ã© leve,
+mas nÃ£o Ã© tÃ©rmico.
 
 1136
 01:21:12,506 --> 01:21:14,645
-Por isso, aposto que é algo tropical,
+Por isso, aposto que Ã© algo tropical,
 ou um deserto.
 
 1137
 01:21:14,717 --> 01:21:18,107
 60 segundos,
-para o lançamento.
+para o lanÃ§amento.
 
 1138
 01:21:19,346 --> 01:21:21,485
@@ -5048,7 +5047,7 @@ Aquele vestido era lindo.
 
 1139
 01:21:22,141 --> 01:21:25,197
-Na minha opinião,
+Na minha opiniÃ£o,
 o mais bonito de todos.
 
 1140
@@ -5061,49 +5060,49 @@ Queria dizer isto porque...
 
 1142
 01:21:29,523 --> 01:21:30,870
-Pára.
+PÃ¡ra.
 
 1143
 01:21:31,984 --> 01:21:34,957
-Não te esqueças, ainda és a minha aposta,
+NÃ£o te esqueÃ§as, ainda Ã©s a minha aposta,
 Rapariga em Chamas.
 
 1144
 01:21:51,670 --> 01:21:54,226
 10 segundos,
-para o lançamento.
+para o lanÃ§amento.
 
 1145
 01:22:16,987 --> 01:22:18,655
-Não!
+NÃ£o!
 
 1146
 01:22:18,656 --> 01:22:20,753
-Cinna! Não!
+Cinna! NÃ£o!
 
 1147
 01:22:23,744 --> 01:22:26,008
-Não! Não! Não!
+NÃ£o! NÃ£o! NÃ£o!
 
 1148
 01:22:26,038 --> 01:22:28,164
-Não! Cinna!
+NÃ£o! Cinna!
 
 1149
 01:22:28,165 --> 01:22:32,181
-Não! Não! Não!
+NÃ£o! NÃ£o! NÃ£o!
 
 1150
 01:22:33,045 --> 01:22:34,392
-Não! Não!
+NÃ£o! NÃ£o!
 
 1151
 01:22:36,548 --> 01:22:39,563
-Não, não...
+NÃ£o, nÃ£o...
 
 1152
 01:23:00,280 --> 01:23:03,838
-Que comecem os Septuagésimos
+Que comecem os SeptuagÃ©simos
 Quintos, Jogos da Fome.
 
 1153
@@ -5128,7 +5127,7 @@ cinco, quatro,
 
 1158
 01:23:21,885 --> 01:23:24,775
-três, dois,
+trÃªs, dois,
 
 1159
 01:23:24,805 --> 01:23:26,152
@@ -5137,7 +5136,7 @@ um.
 1160
 01:24:10,517 --> 01:24:12,114
 Ainda bem que somos aliados,
-não achas?
+nÃ£o achas?
 
 1161
 01:24:12,936 --> 01:24:15,451
@@ -5150,22 +5149,22 @@ Abaixa-te.
 
 1163
 01:24:21,111 --> 01:24:22,541
-Não confies em ninguém
+NÃ£o confies em ninguÃ©m
 do 1 e do 2.
 
 1164
 01:24:22,571 --> 01:24:24,293
 Cubro este lado,
-mantém-los afastados.
+mantÃ©m-los afastados.
 
 1165
 01:24:24,448 --> 01:24:25,961
-Vou à procura do Peeta.
+Vou Ã  procura do Peeta.
 
 1166
 01:24:29,369 --> 01:24:31,592
 Katniss, a Mags encontrou-o,
-está aqui.
+estÃ¡ aqui.
 
 1167
 01:25:25,342 --> 01:25:27,606
@@ -5183,11 +5182,11 @@ Aqui vamos.
 
 1170
 01:25:51,827 --> 01:25:53,841
-Está tudo bem?
+EstÃ¡ tudo bem?
 
 1171
 01:25:55,664 --> 01:25:57,011
-Está bem?
+EstÃ¡ bem?
 
 1172
 01:26:01,628 --> 01:26:03,267
@@ -5195,12 +5194,12 @@ Meu Deus, que calor.
 
 1173
 01:26:03,589 --> 01:26:05,019
-Temos de encontrar água.
+Temos de encontrar Ã¡gua.
 
 1174
 01:26:16,560 --> 01:26:18,532
-Creio que a época
-das mãos dadas já era.
+Creio que a Ã©poca
+das mÃ£os dadas jÃ¡ era.
 
 1175
 01:26:19,813 --> 01:26:21,368
@@ -5208,12 +5207,12 @@ Achas piada?
 
 1176
 01:26:21,481 --> 01:26:25,039
-Sempre que ouvir o soar de um canhão,
-é música para os meus ouvidos.
+Sempre que ouvir o soar de um canhÃ£o,
+Ã© mÃºsica para os meus ouvidos.
 
 1177
 01:26:25,319 --> 01:26:27,208
-Não quero saber deles.
+NÃ£o quero saber deles.
 
 1178
 01:26:27,821 --> 01:26:29,585
@@ -5230,7 +5229,7 @@ O que o Haymitch diria?
 
 1181
 01:26:34,828 --> 01:26:36,217
-O Haymitch não está aqui.
+O Haymitch nÃ£o estÃ¡ aqui.
 
 1182
 01:26:37,497 --> 01:26:38,802
@@ -5238,7 +5237,7 @@ Vamos continuar.
 
 1183
 01:27:23,126 --> 01:27:24,431
-Peeta, não!
+Peeta, nÃ£o!
 
 1184
 01:27:30,634 --> 01:27:34,608
@@ -5246,12 +5245,12 @@ Peeta?
 
 1185
 01:27:34,638 --> 01:27:36,973
-Não está a respirar!
-Não está a respirar!
+NÃ£o estÃ¡ a respirar!
+NÃ£o estÃ¡ a respirar!
 
 1186
 01:27:36,974 --> 01:27:38,821
-Ele não está a respirar!
+Ele nÃ£o estÃ¡ a respirar!
 Peeta!
 
 1187
@@ -5260,12 +5259,12 @@ Peeta?
 
 1188
 01:27:48,485 --> 01:27:51,375
-- Anda lá! Anda lá!
+- Anda lÃ¡! Anda lÃ¡!
 - Por favor, acorda.
 
 1189
 01:27:51,697 --> 01:27:53,002
-Não.
+NÃ£o.
 
 1190
 01:27:55,659 --> 01:27:56,964
@@ -5273,8 +5272,8 @@ Por favor, acorda.
 
 1191
 01:27:57,202 --> 01:27:59,133
-- Anda lá! Anda lá!
-- Anda lá!
+- Anda lÃ¡! Anda lÃ¡!
+- Anda lÃ¡!
 
 1192
 01:27:59,579 --> 01:28:01,302
@@ -5282,12 +5281,12 @@ Aproximem-me.
 
 1193
 01:28:06,169 --> 01:28:07,558
-Canhão pronto?
+CanhÃ£o pronto?
 
 1194
 01:28:11,591 --> 01:28:15,232
-Anda lá.
-Anda lá, Peeta!
+Anda lÃ¡.
+Anda lÃ¡, Peeta!
 
 1195
 01:28:15,595 --> 01:28:19,305
@@ -5295,7 +5294,7 @@ Peeta, por favor...
 
 1196
 01:28:21,351 --> 01:28:22,823
-Anda lá!
+Anda lÃ¡!
 
 1197
 01:28:24,100 --> 01:28:26,120
@@ -5308,7 +5307,7 @@ Meu Deus!
 1199
 01:28:32,404 --> 01:28:34,084
 Tem cuidado,
-há um campo de energia ali à frente.
+hÃ¡ um campo de energia ali Ã  frente.
 
 1200
 01:28:37,868 --> 01:28:41,008
@@ -5318,12 +5317,12 @@ Estavas morto.
 1201
 01:28:41,371 --> 01:28:44,100
 Estavas morto.
-O teu coração parou.
+O teu coraÃ§Ã£o parou.
 
 1202
 01:28:44,101 --> 01:28:47,848
 Estou bem,
-já está a funcionar.
+jÃ¡ estÃ¡ a funcionar.
 
 1203
 01:28:50,964 --> 01:28:53,896
@@ -5332,17 +5331,17 @@ já está a funcionar.
 
 1204
 01:29:03,769 --> 01:29:05,074
-Já passou.
+JÃ¡ passou.
 
 1205
 01:29:13,070 --> 01:29:15,404
 Um dia quero amar
-alguém assim.
+alguÃ©m assim.
 
 1206
 01:29:15,405 --> 01:29:19,713
-E irás, querida.
-Irás.
+E irÃ¡s, querida.
+IrÃ¡s.
 
 1207
 01:29:41,431 --> 01:29:42,778
@@ -5354,21 +5353,21 @@ O campo de energia.
 
 1209
 01:30:41,158 --> 01:30:43,630
-É uma cúpula.
+Ã‰ uma cÃºpula.
 Estamos no limite da arena.
 
 1210
 01:30:43,743 --> 01:30:46,049
-Não vi água em lado nenhum.
+NÃ£o vi Ã¡gua em lado nenhum.
 
 1211
 01:30:47,497 --> 01:30:49,303
-Daqui a pouco é de noite.
+Daqui a pouco Ã© de noite.
 
 1212
 01:30:49,332 --> 01:30:51,876
 Temos a retaguarda protegida,
-deveríamos montar o acampamento,
+deverÃ­amos montar o acampamento,
 
 1213
 01:30:51,877 --> 01:30:54,808
@@ -5382,7 +5381,7 @@ Nem penses.
 1215
 01:30:58,175 --> 01:31:00,926
 Querida, aquilo que fiz
-ao Peeta, há bocado,
+ao Peeta, hÃ¡ bocado,
 
 1216
 01:31:00,927 --> 01:31:02,261
@@ -5391,24 +5390,24 @@ chama-se salvar-lhe a vida.
 1217
 01:31:02,262 --> 01:31:06,320
 Se vos quisesse matar,
-já o teria feito.
+jÃ¡ o teria feito.
 
 1218
 01:31:10,187 --> 01:31:12,576
-Porque não aproveitas para descansar?
+Porque nÃ£o aproveitas para descansar?
 Eu fico com o primeiro turno.
 
 1219
 01:31:15,108 --> 01:31:17,039
-Só um bocado.
+SÃ³ um bocado.
 
 1220
 01:31:34,044 --> 01:31:35,432
-Como é que ele está?
+Como Ã© que ele estÃ¡?
 
 1221
 01:31:37,631 --> 01:31:40,466
-Acho que está bem.
+Acho que estÃ¡ bem.
 
 1222
 01:31:40,467 --> 01:31:43,273
@@ -5448,25 +5447,25 @@ Olha.
 
 1231
 01:32:40,527 --> 01:32:41,694
-O que é isso?
+O que Ã© isso?
 
 1232
 01:32:41,695 --> 01:32:43,250
-É do Haymitch.
+Ã‰ do Haymitch.
 
 1233
 01:32:45,282 --> 01:32:48,130
-- Acho que é uma goteira.
-- Uma quê?
+- Acho que Ã© uma goteira.
+- Uma quÃª?
 
 1234
 01:33:03,508 --> 01:33:06,343
-Só podem estar a gozar comigo,
-só podem estar a gozar.
+SÃ³ podem estar a gozar comigo,
+sÃ³ podem estar a gozar.
 
 1235
 01:33:06,344 --> 01:33:08,150
-Bebe um pouco de água.
+Bebe um pouco de Ã¡gua.
 
 1236
 01:33:17,647 --> 01:33:19,286
@@ -5479,7 +5478,7 @@ para a Mags.
 
 1238
 01:33:26,197 --> 01:33:27,711
-Aqui está.
+Aqui estÃ¡.
 
 1239
 01:33:35,498 --> 01:33:36,887
@@ -5492,7 +5491,7 @@ Contei 12.
 1241
 01:34:11,701 --> 01:34:14,883
 - Meia-noite?
-- Ou o número dos Distritos.
+- Ou o nÃºmero dos Distritos.
 
 1242
 01:34:30,887 --> 01:34:32,721
@@ -5500,16 +5499,16 @@ Bem...
 
 1243
 01:34:32,722 --> 01:34:36,697
-Se não vais dormir. Vou eu.
+Se nÃ£o vais dormir. Vou eu.
 
 1244
 01:34:37,060 --> 01:34:38,907
-Está bem.
+EstÃ¡ bem.
 
 1245
 01:35:58,224 --> 01:36:01,948
 Fujam! Fujam!
-O nevoeiro é venenoso!
+O nevoeiro Ã© venenoso!
 
 1246
 01:36:02,479 --> 01:36:04,159
@@ -5527,7 +5526,7 @@ Meu Deus!
 1249
 01:37:15,385 --> 01:37:18,608
 Mags, por favor!
-Anda lá. Anda lá!
+Anda lÃ¡. Anda lÃ¡!
 
 1250
 01:37:20,723 --> 01:37:22,112
@@ -5535,7 +5534,7 @@ Peeta.
 
 1251
 01:37:28,648 --> 01:37:30,120
-Não posso carregá-lo.
+NÃ£o posso carregÃ¡-lo.
 
 1252
 01:37:30,733 --> 01:37:32,247
@@ -5579,7 +5578,7 @@ Temos que sair daqui!
 
 1261
 01:37:51,754 --> 01:37:54,923
-Anda lá. Anda.
+Anda lÃ¡. Anda.
 Vamos.
 
 1262
@@ -5592,8 +5591,8 @@ Merda!
 
 1264
 01:39:45,785 --> 01:39:49,551
-A água!
-A água ajuda.
+A Ã¡gua!
+A Ã¡gua ajuda.
 
 1265
 01:40:37,587 --> 01:40:39,392
@@ -5605,7 +5604,7 @@ Sinto muito pela Mags.
 
 1267
 01:41:15,833 --> 01:41:17,931
-Ela também não sobreviveria.
+Ela tambÃ©m nÃ£o sobreviveria.
 
 1268
 01:41:19,378 --> 01:41:21,184
@@ -5634,13 +5633,13 @@ Temos que ir para a praia!
 
 1274
 01:44:18,474 --> 01:44:21,781
-- Quem é?
-- É uma Morphling. Ajudem-me.
+- Quem Ã©?
+- Ã‰ uma Morphling. Ajudem-me.
 
 1275
 01:44:47,211 --> 01:44:49,809
-Está tudo bem,
-está tudo bem.
+EstÃ¡ tudo bem,
+estÃ¡ tudo bem.
 
 1276
 01:44:53,342 --> 01:44:57,525
@@ -5653,7 +5652,7 @@ Olha para aquilo.
 
 1278
 01:45:01,851 --> 01:45:03,656
-É fantástico, não achas?
+Ã‰ fantÃ¡stico, nÃ£o achas?
 
 1279
 01:45:03,936 --> 01:45:05,658
@@ -5661,7 +5660,7 @@ Tantas cores.
 
 1280
 01:45:06,439 --> 01:45:09,037
-Não te preocupes com mais nada.
+NÃ£o te preocupes com mais nada.
 
 1281
 01:45:09,358 --> 01:45:10,663
@@ -5669,8 +5668,8 @@ Estou aqui contigo.
 
 1282
 01:45:11,402 --> 01:45:14,000
-Está tudo bem,
-está tudo bem.
+EstÃ¡ tudo bem,
+estÃ¡ tudo bem.
 
 1283
 01:46:12,922 --> 01:46:17,063
@@ -5687,7 +5686,7 @@ Foi o que me pareceu.
 
 1286
 01:46:27,019 --> 01:46:29,117
-Não faz sentido.
+NÃ£o faz sentido.
 
 1287
 01:46:56,632 --> 01:46:58,938
@@ -5699,11 +5698,11 @@ Obrigada.
 
 1289
 01:47:12,314 --> 01:47:13,786
-Isto é novo.
+Isto Ã© novo.
 
 1290
 01:48:06,744 --> 01:48:08,549
-Não estamos sozinhos.
+NÃ£o estamos sozinhos.
 
 1291
 01:48:17,129 --> 01:48:18,559
@@ -5727,25 +5726,25 @@ Bem...
 
 1296
 01:48:40,819 --> 01:48:42,542
-Tirei-os de lá.
+Tirei-os de lÃ¡.
 
 1297
 01:48:42,613 --> 01:48:44,822
-Estávamos enfiados
+EstÃ¡vamos enfiados
 nas profundezas da floresta,
 
 1298
 01:48:44,823 --> 01:48:46,879
 onde pensava
-que estávamos em segurança.
+que estÃ¡vamos em seguranÃ§a.
 
 1299
 01:48:47,660 --> 01:48:49,590
-Foi quando começou a chover.
+Foi quando comeÃ§ou a chover.
 
 1300
 01:48:50,579 --> 01:48:52,260
-Pensava que era água, mas não,
+Pensava que era Ã¡gua, mas nÃ£o,
 
 1301
 01:48:52,289 --> 01:48:54,387
@@ -5767,8 +5766,8 @@ Estava afogar-nos.
 
 1305
 01:49:00,422 --> 01:49:03,341
-Andávamos por aí
-a engasgarmo-nos nele, às cegas.
+AndÃ¡vamos por aÃ­
+a engasgarmo-nos nele, Ã s cegas.
 
 1306
 01:49:03,342 --> 01:49:04,425
@@ -5785,7 +5784,7 @@ Tique-taque. Tique-taque.
 
 1309
 01:49:09,139 --> 01:49:11,516
-Podia não ser grande coisa,
+Podia nÃ£o ser grande coisa,
 mas era do meu Distrito.
 
 1310
@@ -5795,22 +5794,22 @@ Tique-taque.
 1311
 01:49:16,438 --> 01:49:18,189
 - Tique-taque.
-- Que é que ela tem?
+- Que Ã© que ela tem?
 
 1312
 01:49:18,190 --> 01:49:19,816
-- Está em choque.
+- EstÃ¡ em choque.
 - Tique-taque.
 
 1313
 01:49:19,817 --> 01:49:22,944
-A desidratação não ajuda.
-Têm água potável?
+A desidrataÃ§Ã£o nÃ£o ajuda.
+TÃªm Ã¡gua potÃ¡vel?
 
 1314
 01:49:22,945 --> 01:49:24,112
 - Podemos arranjar.
-- Só...
+- SÃ³...
 
 1315
 01:49:24,113 --> 01:49:25,280
@@ -5827,7 +5826,7 @@ Basta!
 
 1318
 01:49:30,119 --> 01:49:32,328
-O que estás a fazer?
+O que estÃ¡s a fazer?
 
 1319
 01:49:32,329 --> 01:49:34,831
@@ -5835,7 +5834,7 @@ Salvei-os para ti!
 
 1320
 01:49:34,832 --> 01:49:36,262
-Está tudo bem.
+EstÃ¡ tudo bem.
 
 1321
 01:49:36,292 --> 01:49:37,458
@@ -5844,7 +5843,7 @@ Larga-me, Finnick!
 1322
 01:49:37,459 --> 01:49:38,710
 Para mim?
-O que é que ela está a dizer?
+O que Ã© que ela estÃ¡ a dizer?
 
 1323
 01:49:38,711 --> 01:49:39,794
@@ -5852,7 +5851,7 @@ Larga-me.
 
 1324
 01:49:39,795 --> 01:49:41,809
-- Não os querias como aliados?
+- NÃ£o os querias como aliados?
 - Estou bem.
 
 1325
@@ -5874,25 +5873,25 @@ Tique-taque, certo.
 
 1329
 01:50:07,990 --> 01:50:11,881
-- O que é Beetee está a fazer para ali?
-- Aquele cilindro electromagnético?
+- O que Ã© Beetee estÃ¡ a fazer para ali?
+- Aquele cilindro electromagnÃ©tico?
 
 1330
 01:50:13,662 --> 01:50:16,344
-Encontrou aquilo na Cornucópia?
+Encontrou aquilo na CornucÃ³pia?
 
 1331
 01:50:16,665 --> 01:50:18,554
-À conta disso fui esfaqueada nas costas.
+Ã€ conta disso fui esfaqueada nas costas.
 
 1332
 01:50:19,585 --> 01:50:21,307
 - Tique-taque. Tique-taque.
-- Está bem!
+- EstÃ¡ bem!
 
 1333
 01:50:21,754 --> 01:50:23,212
-Já não suporto.
+JÃ¡ nÃ£o suporto.
 
 1334
 01:50:23,213 --> 01:50:25,311
@@ -5904,47 +5903,47 @@ Tique-taque.
 
 1336
 01:50:39,521 --> 01:50:43,900
-É um relógio.
+Ã‰ um relÃ³gio.
 
 1337
 01:50:43,901 --> 01:50:46,569
-Meu Deus, é um relógio!
-Wiress, és um génio!
+Meu Deus, Ã© um relÃ³gio!
+Wiress, Ã©s um gÃ©nio!
 
 1338
 01:50:46,570 --> 01:50:47,917
-És um génio!
+Ã‰s um gÃ©nio!
 
 1339
 01:50:56,038 --> 01:50:59,040
 A arena parece funcionar
-como se fosse um relógio.
+como se fosse um relÃ³gio.
 
 1340
 01:50:59,041 --> 01:51:03,044
-Com uma nova ameaça, a cada hora,
-no seu respectivo perímetro.
+Com uma nova ameaÃ§a, a cada hora,
+no seu respectivo perÃ­metro.
 
 1341
 01:51:03,045 --> 01:51:04,725
-Começa com os relâmpagos.
+ComeÃ§a com os relÃ¢mpagos.
 
 1342
 01:51:04,880 --> 01:51:06,714
-Depois há a chuva de sangue,
+Depois hÃ¡ a chuva de sangue,
 o nevoeiro e os macacos.
 
 1343
 01:51:06,715 --> 01:51:08,216
-Estas são as primeiras quatro horas.
+Estas sÃ£o as primeiras quatro horas.
 
 1344
 01:51:08,217 --> 01:51:10,593
-Às 10 é aquela onda gigante.
+Ã€s 10 Ã© aquela onda gigante.
 
 1345
 01:51:10,594 --> 01:51:12,608
-Wiress, és um génio.
+Wiress, Ã©s um gÃ©nio.
 
 1346
 01:51:12,888 --> 01:51:14,694
@@ -5952,13 +5951,13 @@ O ponteiro aponta para o meio-dia.
 
 1347
 01:51:14,890 --> 01:51:17,266
-É onde se dá os relâmpagos,
-ao meio-dia e à meia-noite.
+Ã‰ onde se dÃ¡ os relÃ¢mpagos,
+ao meio-dia e Ã  meia-noite.
 
 1348
 01:51:17,267 --> 01:51:19,865
-- Relâmpagos onde?
-- Além, naquela grande árvore.
+- RelÃ¢mpagos onde?
+- AlÃ©m, naquela grande Ã¡rvore.
 
 1349
 01:51:23,107 --> 01:51:24,399
@@ -5967,25 +5966,25 @@ Ainda bem.
 1350
 01:51:24,400 --> 01:51:28,541
 Tique e o taque.
-Um rato subiu o relógio.
+Um rato subiu o relÃ³gio.
 
 1351
 01:51:28,570 --> 01:51:31,239
-O relógio apanhou um.
+O relÃ³gio apanhou um.
 O rato fugiu...
 
 1352
 01:51:31,240 --> 01:51:33,087
-A história do Tique e o taque.
+A histÃ³ria do Tique e o taque.
 
 1353
 01:51:36,453 --> 01:51:38,746
-Então das 12h à 1h,
-é o relâmpago.
+EntÃ£o das 12h Ã  1h,
+Ã© o relÃ¢mpago.
 
 1354
 01:51:38,747 --> 01:51:40,720
-Da 1h às 2h é a chuva de sangue,
+Da 1h Ã s 2h Ã© a chuva de sangue,
 
 1355
 01:51:40,749 --> 01:51:43,222
@@ -5995,15 +5994,15 @@ E por fim, os macacos.
 1356
 01:51:43,252 --> 01:51:47,088
 Tique-taque.
-O cão ladrou para o relógio.
+O cÃ£o ladrou para o relÃ³gio.
 
 1357
 01:51:47,089 --> 01:51:48,297
-O relógio parou nas 3h.
+O relÃ³gio parou nas 3h.
 
 1358
 01:51:48,298 --> 01:51:49,757
-Das 10h às 11h, é a onda.
+Das 10h Ã s 11h, Ã© a onda.
 
 1359
 01:51:49,758 --> 01:51:51,634
@@ -6012,12 +6011,12 @@ viram mais alguma coisa?
 
 1360
 01:51:51,635 --> 01:51:52,760
-A história do Tique e o taque.
+A histÃ³ria do Tique e o taque.
 
 1361
 01:51:52,761 --> 01:51:54,679
-- Nada à excepção de sangue.
-- Não faz mal.
+- Nada Ã  excepÃ§Ã£o de sangue.
+- NÃ£o faz mal.
 
 1362
 01:51:54,680 --> 01:51:57,432
@@ -6026,7 +6025,7 @@ que se encontra activo, ficaremos bem.
 
 1363
 01:51:57,433 --> 01:51:59,196
-Resumindo, é isso.
+Resumindo, Ã© isso.
 
 1364
 01:52:27,671 --> 01:52:29,310
@@ -6034,7 +6033,7 @@ Gira-a, roda a arena.
 
 1365
 01:52:37,473 --> 01:52:38,778
-Vá lá! Vá lá!
+VÃ¡ lÃ¡! VÃ¡ lÃ¡!
 
 1366
 01:52:58,076 --> 01:52:59,381
@@ -6042,7 +6041,7 @@ Agarra-te!
 
 1367
 01:53:14,760 --> 01:53:17,483
-Não!
+NÃ£o!
 
 1368
 01:53:19,765 --> 01:53:21,362
@@ -6050,12 +6049,12 @@ Muito bem, chega.
 
 1369
 01:53:22,518 --> 01:53:24,323
-Vamos lá ver
-se sabem que horas são.
+Vamos lÃ¡ ver
+se sabem que horas sÃ£o.
 
 1370
 01:53:47,626 --> 01:53:48,931
-Estás bem?
+EstÃ¡s bem?
 
 1371
 01:53:51,547 --> 01:53:55,896
@@ -6064,26 +6063,26 @@ para sair desta maldita ilha.
 
 1372
 01:54:03,559 --> 01:54:06,143
-Para além do Brutus e da Enobaria,
+Para alÃ©m do Brutus e da Enobaria,
 sobra quem?
 
 1373
 01:54:06,144 --> 01:54:07,895
-Talvez o Chaff, só esses três.
+Talvez o Chaff, sÃ³ esses trÃªs.
 
 1374
 01:54:07,896 --> 01:54:10,481
-Eles sabem que estão em desvantagem
-numérica, duvido que voltem atacar.
+Eles sabem que estÃ£o em desvantagem
+numÃ©rica, duvido que voltem atacar.
 
 1375
 01:54:10,482 --> 01:54:12,149
-Estamos em segurança na praia.
+Estamos em seguranÃ§a na praia.
 
 1376
 01:54:12,150 --> 01:54:13,581
-Então o que fazemos?
-Caçamo-los?
+EntÃ£o o que fazemos?
+CaÃ§amo-los?
 
 1377
 01:54:15,404 --> 01:54:17,209
@@ -6096,7 +6095,7 @@ Prim!
 1379
 01:54:18,407 --> 01:54:20,324
 -Prim! Prim!
-- Não!
+- NÃ£o!
 
 1380
 01:54:20,325 --> 01:54:22,118
@@ -6124,7 +6123,7 @@ Katniss!
 
 1386
 01:54:43,098 --> 01:54:44,181
-Estás bem?
+EstÃ¡s bem?
 
 1387
 01:54:44,182 --> 01:54:45,600
@@ -6136,7 +6135,7 @@ Finnick!
 
 1389
 01:54:46,685 --> 01:54:48,449
-- Não é ela!
+- NÃ£o Ã© ela!
 - Annie!
 
 1390
@@ -6146,16 +6145,16 @@ Annie!
 1391
 01:54:50,188 --> 01:54:53,441
 - Annie! Annie!
--Finnick! Não é ela!
+-Finnick! NÃ£o Ã© ela!
 
 1392
 01:54:53,442 --> 01:54:54,859
-Não é ela.
-É um Mimo-gaio.
+NÃ£o Ã© ela.
+Ã‰ um Mimo-gaio.
 
 1393
 01:54:54,860 --> 01:54:56,152
-E onde é que eles ouviram isto?
+E onde Ã© que eles ouviram isto?
 
 1394
 01:54:56,153 --> 01:54:57,486
@@ -6180,41 +6179,41 @@ Peeta!
 
 1399
 01:55:25,140 --> 01:55:27,655
-Pára! Pára!
-Está tudo bem!
+PÃ¡ra! PÃ¡ra!
+EstÃ¡ tudo bem!
 
 1400
 01:55:29,728 --> 01:55:32,368
-Está tudo bem. São só pássaros.
-Não é real.
+EstÃ¡ tudo bem. SÃ£o sÃ³ pÃ¡ssaros.
+NÃ£o Ã© real.
 
 1401
 01:55:44,034 --> 01:55:45,993
-Está tudo bem. Já se foram.
+EstÃ¡ tudo bem. JÃ¡ se foram.
 
 1402
 01:55:45,994 --> 01:55:48,217
-A hora acabou, está tudo bem.
+A hora acabou, estÃ¡ tudo bem.
 
 1403
 01:55:49,081 --> 01:55:51,415
 - Prim! Encontra a Prim!
-- Não, não. A Prim está bem.
+- NÃ£o, nÃ£o. A Prim estÃ¡ bem.
 
 1404
 01:55:51,416 --> 01:55:54,515
-- Estás bem?
-- Estou óptimo.
+- EstÃ¡s bem?
+- Estou Ã³ptimo.
 
 1405
 01:55:54,878 --> 01:55:57,726
-Eles não vão tocar na Prim.
-Está bem?
+Eles nÃ£o vÃ£o tocar na Prim.
+EstÃ¡ bem?
 
 1406
 01:55:59,591 --> 01:56:02,356
-O teu noivo está certo.
-O país inteiro adora a tua irmã.
+O teu noivo estÃ¡ certo.
+O paÃ­s inteiro adora a tua irmÃ£.
 
 1407
 01:56:02,844 --> 01:56:05,054
@@ -6227,7 +6226,7 @@ esquece os Distritos,
 
 1409
 01:56:06,181 --> 01:56:10,322
-haveria uma guerra no Capitólio.
+haveria uma guerra no CapitÃ³lio.
 
 1410
 01:56:13,772 --> 01:56:15,731
@@ -6235,11 +6234,11 @@ Que te parece, Snow?
 
 1411
 01:56:15,732 --> 01:56:19,665
-E se incendiássemos o teu quintal?
+E se incendiÃ¡ssemos o teu quintal?
 
 1412
 01:56:20,195 --> 01:56:24,253
-Não podes mandar-nos
+NÃ£o podes mandar-nos
 a todos para aqui!
 
 1413
@@ -6248,16 +6247,16 @@ O que foi?
 
 1414
 01:56:31,915 --> 01:56:33,679
-Não me podem fazer nada.
+NÃ£o me podem fazer nada.
 
 1415
 01:56:34,459 --> 01:56:36,181
-Não tenho ninguém.
+NÃ£o tenho ninguÃ©m.
 
 1416
 01:56:39,715 --> 01:56:41,520
 Vou buscar-te
-um pouco de água.
+um pouco de Ã¡gua.
 
 1417
 01:57:07,993 --> 01:57:09,423
@@ -6265,25 +6264,25 @@ Obrigada.
 
 1418
 01:57:21,173 --> 01:57:22,561
-Quem é a Annie?
+Quem Ã© a Annie?
 
 1419
 01:57:26,928 --> 01:57:30,069
-Falas da Annie Cresta, a miúda
+Falas da Annie Cresta, a miÃºda
 pela qual a Mags se voluntariou?
 
 1420
 01:57:31,516 --> 01:57:35,574
-Ela ganhou há uns 4,
-não, 5 anos atrás.
+Ela ganhou hÃ¡ uns 4,
+nÃ£o, 5 anos atrÃ¡s.
 
 1421
 01:57:36,855 --> 01:57:38,994
-Ela é a tal que ficou...
+Ela Ã© a tal que ficou...
 
 1422
 01:57:49,159 --> 01:57:51,173
-O amor é uma coisa estranha.
+O amor Ã© uma coisa estranha.
 
 1423
 01:57:55,457 --> 01:57:57,596
@@ -6299,12 +6298,12 @@ Tenho um plano.
 
 1426
 01:58:08,470 --> 01:58:10,846
-Onde é que os Carreiristas
+Onde Ã© que os Carreiristas
 se sentem seguros? Na floresta?
 
 1427
 01:58:10,847 --> 01:58:12,528
-A floresta é um pesadelo.
+A floresta Ã© um pesadelo.
 
 1428
 01:58:12,808 --> 01:58:14,558
@@ -6312,35 +6311,35 @@ Provavelmente aqui na praia.
 
 1429
 01:58:14,559 --> 01:58:18,187
-- Então porque não estão aqui?
-- Porque estamos cá nós. Reclamámo-la.
+- EntÃ£o porque nÃ£o estÃ£o aqui?
+- Porque estamos cÃ¡ nÃ³s. ReclamÃ¡mo-la.
 
 1430
 01:58:18,188 --> 01:58:19,980
-Se saíssemos,
-viriam para cá?
+Se saÃ­ssemos,
+viriam para cÃ¡?
 
 1431
 01:58:19,981 --> 01:58:21,982
 Ou ficariam escondidos
-entre as árvores.
+entre as Ã¡rvores.
 
 1432
 01:58:21,983 --> 01:58:23,818
-É uma questão de horas
+Ã‰ uma questÃ£o de horas
 
 1433
 01:58:23,819 --> 01:58:26,375
-até sermos engolidos
+atÃ© sermos engolidos
 pela onda das 10h.
 
 1434
 01:58:26,655 --> 01:58:27,905
-O que acontece à meia-noite?
+O que acontece Ã  meia-noite?
 
 1435
 01:58:27,906 --> 01:58:29,323
-Cai um relâmpago naquela árvore.
+Cai um relÃ¢mpago naquela Ã¡rvore.
 
 1436
 01:58:29,324 --> 01:58:30,699
@@ -6348,8 +6347,8 @@ Eis o que proponho.
 
 1437
 01:58:30,700 --> 01:58:34,174
-Quando começar a escurecer
-saímos da praia e vamos para a árvore.
+Quando comeÃ§ar a escurecer
+saÃ­mos da praia e vamos para a Ã¡rvore.
 
 1438
 01:58:34,496 --> 01:58:36,330
@@ -6359,21 +6358,21 @@ a voltar para a praia.
 1439
 01:58:36,331 --> 01:58:40,389
 Antes da meia-noite,
-ligamos este fio da árvore à água.
+ligamos este fio da Ã¡rvore Ã  Ã¡gua.
 
 1440
 01:58:41,169 --> 01:58:43,642
 E todos que estiverem
-na água ou na areia,
+na Ã¡gua ou na areia,
 
 1441
 01:58:43,713 --> 01:58:45,310
-serão electrocutados.
+serÃ£o electrocutados.
 
 1442
 01:58:47,175 --> 01:58:49,552
-Como é que sabemos que o fio
-não se incendiará?
+Como Ã© que sabemos que o fio
+nÃ£o se incendiarÃ¡?
 
 1443
 01:58:49,553 --> 01:58:51,512
@@ -6382,41 +6381,41 @@ Porque fui eu que o inventei.
 1444
 01:58:51,513 --> 01:58:53,485
 Asseguro-te,
-não se vai incendiar.
+nÃ£o se vai incendiar.
 
 1445
 01:59:04,401 --> 01:59:06,832
-É melhor que ir caçá-los
+Ã‰ melhor que ir caÃ§Ã¡-los
 um por um.
 
 1446
 01:59:06,945 --> 01:59:08,250
-Porque não?
+Porque nÃ£o?
 
 1447
 01:59:08,780 --> 01:59:11,003
-Se falhar, ninguém se magoa. Certo?
+Se falhar, ninguÃ©m se magoa. Certo?
 
 1448
 01:59:11,867 --> 01:59:14,006
-Tentaremos então.
+Tentaremos entÃ£o.
 
 1449
 01:59:14,202 --> 01:59:16,508
-O que precisas que façamos?
+O que precisas que faÃ§amos?
 
 1450
 01:59:17,873 --> 01:59:20,012
 Mantenham-me vivo
-nas próximas 6 horas.
+nas prÃ³ximas 6 horas.
 
 1451
 01:59:20,041 --> 01:59:22,639
-Já seria uma boa ajuda.
+JÃ¡ seria uma boa ajuda.
 
 1452
 01:59:35,891 --> 01:59:37,892
-Acho que deveríamos sair daqui.
+Acho que deverÃ­amos sair daqui.
 
 1453
 01:59:37,893 --> 01:59:39,698
@@ -6424,7 +6423,7 @@ O plano vai funcionar.
 
 1454
 01:59:40,061 --> 01:59:41,478
-Também acho que sim.
+TambÃ©m acho que sim.
 
 1455
 01:59:41,479 --> 01:59:45,441
@@ -6433,7 +6432,7 @@ mortos, sabemos o que vai acontecer.
 
 1456
 01:59:45,442 --> 01:59:47,581
-Não quero ser a primeira
+NÃ£o quero ser a primeira
 atirar a primeira pedra.
 
 1457
@@ -6442,55 +6441,55 @@ E se eles se recusarem?
 
 1458
 01:59:50,113 --> 01:59:52,294
-E se todos nós nos recusarmos?
+E se todos nÃ³s nos recusarmos?
 
 1459
 01:59:52,449 --> 01:59:54,838
-Podemos morrer à mesma.
+Podemos morrer Ã  mesma.
 
 1460
 01:59:55,577 --> 01:59:58,717
-Talvez não. Da última vez,
+Talvez nÃ£o. Da Ãºltima vez,
 correu bem.
 
 1461
 01:59:58,747 --> 02:00:00,956
-Não vão cometer o mesmo erro.
+NÃ£o vÃ£o cometer o mesmo erro.
 
 1462
 02:00:00,957 --> 02:00:03,889
-Ambos sabemos que só um
-sairá daqui vivo.
+Ambos sabemos que sÃ³ um
+sairÃ¡ daqui vivo.
 
 1463
 02:00:04,085 --> 02:00:06,475
-E será um de nós.
+E serÃ¡ um de nÃ³s.
 
 1464
 02:00:08,840 --> 02:00:11,271
-Os Carreiristas andam por aí.
+Os Carreiristas andam por aÃ­.
 
 1465
 02:00:11,968 --> 02:00:15,108
-Ficamos com eles até à meia-noite.
+Ficamos com eles atÃ© Ã  meia-noite.
 
 1466
 02:00:15,263 --> 02:00:18,153
-Se ouvirmos um canhão,
+Se ouvirmos um canhÃ£o,
 vamos embora.
 
 1467
 02:00:30,528 --> 02:00:32,529
-Katniss, não...
+Katniss, nÃ£o...
 
 1468
 02:00:32,530 --> 02:00:34,365
-Não sei o que combinaste
+NÃ£o sei o que combinaste
 com o Haymitch,
 
 1469
 02:00:34,366 --> 02:00:36,880
-mas ele também
+mas ele tambÃ©m
 me prometeu algo.
 
 1470
@@ -6507,7 +6506,7 @@ Ficaria sem nada.
 
 1473
 02:00:56,388 --> 02:00:58,443
-Não tenho mais ninguém.
+NÃ£o tenho mais ninguÃ©m.
 
 1474
 02:00:58,807 --> 02:01:00,153
@@ -6515,11 +6514,11 @@ Peeta.
 
 1475
 02:01:00,225 --> 02:01:01,684
-Contigo é diferente.
+Contigo Ã© diferente.
 
 1476
 02:01:01,685 --> 02:01:03,490
-A tua família precisa de ti.
+A tua famÃ­lia precisa de ti.
 
 1477
 02:01:12,404 --> 02:01:13,792
@@ -6535,7 +6534,7 @@ E tu?
 
 1480
 02:01:29,671 --> 02:01:31,351
-Ninguém precisa de mim.
+NinguÃ©m precisa de mim.
 
 1481
 02:01:34,217 --> 02:01:38,191
@@ -6544,15 +6543,15 @@ Eu preciso de ti.
 
 1482
 02:02:02,412 --> 02:02:04,551
-Está na hora, pombinhos.
+EstÃ¡ na hora, pombinhos.
 
 1483
 02:02:10,253 --> 02:02:12,629
-Ela está preparada para lutar.
+Ela estÃ¡ preparada para lutar.
 
 1484
 02:02:12,630 --> 02:02:14,394
-Esta é a nossa menina.
+Esta Ã© a nossa menina.
 
 1485
 02:02:18,428 --> 02:02:20,859
@@ -6561,7 +6560,7 @@ Foi o que previste.
 1486
 02:02:27,562 --> 02:02:30,035
 Cada movimento,
-cada estratégia.
+cada estratÃ©gia.
 
 1487
 02:02:30,732 --> 02:02:32,120
@@ -6573,32 +6572,32 @@ Comemoramos quando acabar?
 
 1489
 02:02:39,449 --> 02:02:43,548
-Até lá,
-sinta-se à vontade.
+AtÃ© lÃ¡,
+sinta-se Ã  vontade.
 
 1490
 02:03:50,687 --> 02:03:52,492
-Sem muita carbonização.
+Sem muita carbonizaÃ§Ã£o.
 
 1491
 02:03:52,647 --> 02:03:56,288
-É um excelente condutor.
-Vamos pôr as mãos à obra.
+Ã‰ um excelente condutor.
+Vamos pÃ´r as mÃ£os Ã  obra.
 
 1492
 02:03:59,362 --> 02:04:03,879
-Um relâmpago contêm
-5 bilhões joules de energia.
+Um relÃ¢mpago contÃªm
+5 bilhÃµes joules de energia.
 
 1493
 02:04:04,617 --> 02:04:07,340
-Não queremos estar nas redondezas
-quando o relâmpago atingir a árvore.
+NÃ£o queremos estar nas redondezas
+quando o relÃ¢mpago atingir a Ã¡rvore.
 
 1494
 02:04:08,329 --> 02:04:10,831
-Vocês as duas,
-vão juntas.
+VocÃªs as duas,
+vÃ£o juntas.
 
 1495
 02:04:10,832 --> 02:04:13,458
@@ -6608,36 +6607,36 @@ Desenrolem-no com cuidado.
 1496
 02:04:13,459 --> 02:04:15,669
 Certifiquem-se que fica submerso
-na água. Estão a perceber?
+na Ã¡gua. EstÃ£o a perceber?
 
 1497
 02:04:15,670 --> 02:04:17,337
-Depois vão para o sector das 2h.
+Depois vÃ£o para o sector das 2h.
 
 1498
 02:04:17,338 --> 02:04:18,810
-Encontramo-nos lá.
+Encontramo-nos lÃ¡.
 
 1499
 02:04:19,007 --> 02:04:20,841
 Vou com elas,
-para protegê-las.
+para protegÃª-las.
 
 1500
 02:04:20,842 --> 02:04:23,148
-Não, ficas aqui para me proteger.
+NÃ£o, ficas aqui para me proteger.
 
 1501
 02:04:23,845 --> 02:04:25,387
-E a árvore.
+E a Ã¡rvore.
 
 1502
 02:04:25,388 --> 02:04:27,014
-Não, tenho que ir com ela.
+NÃ£o, tenho que ir com ela.
 
 1503
 02:04:27,015 --> 02:04:30,642
-Há dois Carreiristas a monte,
+HÃ¡ dois Carreiristas a monte,
 preciso de 2 guardas.
 
 1504
@@ -6646,7 +6645,7 @@ O Finnick pode proteger-te sozinho.
 
 1505
 02:04:32,729 --> 02:04:34,229
-Por que é que o Finnick
+Por que Ã© que o Finnick
 e a Johanna ficam contigo,
 
 1506
@@ -6656,25 +6655,25 @@ e eu e o Peeta tratamos do fio?
 1507
 02:04:36,900 --> 02:04:40,068
 O combinado era manter-me
-vivo até às 12h, correcto?
+vivo atÃ© Ã s 12h, correcto?
 
 1508
 02:04:40,069 --> 02:04:42,696
 Era esse o plano,
-todos concordámos.
+todos concordÃ¡mos.
 
 1509
 02:04:42,697 --> 02:04:46,713
-- Há algum problema?
+- HÃ¡ algum problema?
 - Uma excelente pergunta.
 
 1510
 02:04:48,244 --> 02:04:51,134
-Não. Não há problema.
+NÃ£o. NÃ£o hÃ¡ problema.
 
 1511
 02:04:57,837 --> 02:05:00,060
-Vemo-nos à meia-noite.
+Vemo-nos Ã  meia-noite.
 
 1512
 02:05:00,340 --> 02:05:02,854
@@ -6686,20 +6685,20 @@ Anda.
 
 1514
 02:05:32,705 --> 02:05:36,750
-Quanto mais rápido despacharmos isto,
-mais rápido saio desta maldita praia.
+Quanto mais rÃ¡pido despacharmos isto,
+mais rÃ¡pido saio desta maldita praia.
 
 1515
 02:05:36,751 --> 02:05:38,640
-Não quero morrer electrocutada.
+NÃ£o quero morrer electrocutada.
 
 1516
 02:05:40,046 --> 02:05:41,893
-Há algo.
+HÃ¡ algo.
 
 1517
 02:05:59,315 --> 02:06:01,621
-Não te levantes.
+NÃ£o te levantes.
 
 1518
 02:06:08,616 --> 02:06:10,005
@@ -6707,7 +6706,7 @@ Vamos.
 
 1519
 02:06:28,803 --> 02:06:31,192
-Johanna, onde estás?
+Johanna, onde estÃ¡s?
 
 1520
 02:06:42,275 --> 02:06:44,372
@@ -6735,7 +6734,7 @@ Peeta!
 
 1526
 02:07:55,190 --> 02:07:57,037
-Katniss, onde estás?
+Katniss, onde estÃ¡s?
 
 1527
 02:08:05,566 --> 02:08:07,734
@@ -6751,15 +6750,15 @@ Katniss.
 
 1530
 02:08:25,711 --> 02:08:28,017
-Lembra-te quem é o inimigo.
+Lembra-te quem Ã© o inimigo.
 
 1531
 02:09:06,377 --> 02:09:16,441
-Katniss, afasta-te dessa árvore!
+Katniss, afasta-te dessa Ã¡rvore!
 
 1532
 02:09:36,157 --> 02:09:38,379
-É impossível.
+Ã‰ impossÃ­vel.
 
 1533
 02:09:41,329 --> 02:09:42,801
@@ -6771,7 +6770,7 @@ Plutarch Heavensbee!
 
 1535
 02:09:54,133 --> 02:09:56,773
-Senhor, ficámos sem luz.
+Senhor, ficÃ¡mos sem luz.
 
 1536
 02:12:23,282 --> 02:12:26,534
@@ -6780,12 +6779,12 @@ o que aconteceu ao Peeta.
 
 1537
 02:12:26,535 --> 02:12:28,828
-Mas cooperará?
+Mas cooperarÃ¡?
 
 1538
 02:12:28,829 --> 02:12:31,122
 Sem o Peeta,
-não há garantias.
+nÃ£o hÃ¡ garantias.
 
 1539
 02:12:31,123 --> 02:12:33,721
@@ -6797,40 +6796,40 @@ Bom-dia, querida.
 
 1541
 02:12:45,346 --> 02:12:48,014
-Que estás aqui a fazer com eles?
+Que estÃ¡s aqui a fazer com eles?
 
 1542
 02:12:48,015 --> 02:12:50,975
-Então tu és a seringa
-contra o Capitólio?
+EntÃ£o tu Ã©s a seringa
+contra o CapitÃ³lio?
 
 1543
 02:12:50,976 --> 02:12:53,366
-É por isso que ninguém
+Ã‰ por isso que ninguÃ©m
 te deixa tratar das coisas.
 
 1544
 02:12:53,688 --> 02:12:57,816
-- Que estás aqui a fazer?
-- Pára. Ouve.
+- Que estÃ¡s aqui a fazer?
+- PÃ¡ra. Ouve.
 
 1545
 02:12:57,817 --> 02:13:01,319
-Não te podíamos contar. Com o Snow
+NÃ£o te podÃ­amos contar. Com o Snow
 a vigiar-te, era muito arriscado.
 
 1546
 02:13:01,320 --> 02:13:03,876
-O melhor era não saberes de nada.
+O melhor era nÃ£o saberes de nada.
 
 1547
 02:13:05,533 --> 02:13:07,909
-- Onde está o Peeta?
+- Onde estÃ¡ o Peeta?
 - Katniss...
 
 1548
 02:13:07,910 --> 02:13:10,299
-A missão eras tu.
+A missÃ£o eras tu.
 
 1549
 02:13:10,371 --> 02:13:12,664
@@ -6842,11 +6841,11 @@ Metade dos Tributos sabiam.
 
 1551
 02:13:14,667 --> 02:13:16,556
-Esta é a Revolução.
+Esta Ã© a RevoluÃ§Ã£o.
 
 1552
 02:13:16,711 --> 02:13:19,017
-E tu és o Mimo-gaio.
+E tu Ã©s o Mimo-gaio.
 
 1553
 02:13:19,422 --> 02:13:21,923
@@ -6860,12 +6859,12 @@ a ir para o Distrito 13.
 
 1555
 02:13:25,177 --> 02:13:26,649
-Onde está o Peeta?
+Onde estÃ¡ o Peeta?
 
 1556
 02:13:27,888 --> 02:13:30,181
 Ele ainda tem o localizador
-no braço,
+no braÃ§o,
 
 1557
 02:13:30,182 --> 02:13:31,863
@@ -6874,8 +6873,8 @@ tirar o teu.
 
 1558
 02:13:32,560 --> 02:13:35,433
-- Onde está?
-- No Capitólio.
+- Onde estÃ¡?
+- No CapitÃ³lio.
 
 1559
 02:13:36,689 --> 02:13:39,037
@@ -6889,20 +6888,20 @@ Filho da...
 1561
 02:13:42,278 --> 02:13:45,280
 Prometeste-me que o salvarias,
-não eu!
+nÃ£o eu!
 
 1562
 02:13:45,281 --> 02:13:50,256
 Prometeste-me!
-És um mentiroso!
+Ã‰s um mentiroso!
 
 1563
 02:14:13,601 --> 02:14:15,198
-Olá, Catnip.
+OlÃ¡, Catnip.
 
 1564
 02:14:15,895 --> 02:14:17,312
-Está tudo bem.
+EstÃ¡ tudo bem.
 
 1565
 02:14:17,313 --> 02:14:20,703
@@ -6915,17 +6914,17 @@ Gale?
 
 1567
 02:14:32,661 --> 02:14:35,968
-- Onde está a Prim?
-- Está viva.
+- Onde estÃ¡ a Prim?
+- EstÃ¡ viva.
 
 1568
 02:14:36,791 --> 02:14:39,722
-Tal como a tua mãe.
-Consegui tirá-las a tempo.
+Tal como a tua mÃ£e.
+Consegui tirÃ¡-las a tempo.
 
 1569
 02:14:40,419 --> 02:14:42,100
-Tirá-las de onde?
+TirÃ¡-las de onde?
 
 1570
 02:14:42,797 --> 02:14:44,602
@@ -6933,7 +6932,7 @@ Depois dos Jogos,
 
 1571
 02:14:44,673 --> 02:14:46,771
-o Capitólio enviou naves.
+o CapitÃ³lio enviou naves.
 
 1572
 02:14:49,512 --> 02:14:52,401
@@ -6942,15 +6941,15 @@ bombardearam tudo.
 
 1573
 02:14:56,310 --> 02:14:58,074
-Não estão no Distrito 12?
+NÃ£o estÃ£o no Distrito 12?
 
 1574
 02:15:00,147 --> 02:15:02,286
-Já não existe Distrito 12.
+JÃ¡ nÃ£o existe Distrito 12.
 
 1575
 02:15:03,651 --> 02:15:05,289
-Não sobrou nada.
+NÃ£o sobrou nada.
 
 1576
 02:15:54,000 --> 02:15:56,599
@@ -6959,7 +6958,7 @@ EM CHAMAS
 
 1577
 02:15:56,600 --> 02:15:59,099
-Realização
+RealizaÃ§Ã£o
 
 1578
 02:15:59,100 --> 02:16:02,405
@@ -6971,7 +6970,7 @@ Baseado no bestseller de
 
 1580
 02:16:05,700 --> 02:16:08,905
-Produção
+ProduÃ§Ã£o
 
 1581
 02:16:12,144 --> 02:16:14,605
@@ -6979,11 +6978,11 @@ Fotografia
 
 1582
 02:16:17,300 --> 02:16:19,805
-Edição
+EdiÃ§Ã£o
 
 1583
 02:16:25,355 --> 02:16:27,705
-Música
+MÃºsica
 
 1584
 02:17:12,100 --> 02:17:14,605
@@ -6991,7 +6990,7 @@ A LIONSGATE APRESENTA
 
 1585
 02:17:14,900 --> 02:17:17,406
-Uma produção de
+Uma produÃ§Ã£o de
 
 1586
 02:17:18,305 --> 02:17:24,160
